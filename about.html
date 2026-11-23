@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Altevé Aesthetics · Fort Worth, TX</title>
+  <meta name="description" content="Meet Karla Padilla, MSN, RN, founder and lead injector of Altevé Aesthetics. Fort Worth's luxury clinical med spa near Downtown." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --noir: #0f0f0e;
+      --gold: #B8975A;
+      --gold-light: #DFC99A;
+      --cream: #F6F2EC;
+      --cream-deep: #EDE5D8;
+      --stone: #8a8680;
+      --white: #FFFFFF;
+      --text-dark: #1c1a17;
+      --text-mid: #5e5a54;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--white); color: var(--text-dark); overflow-x: hidden; }
+
+    /* NAV */
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 26px 48px; background: var(--white); border-bottom: 0.5px solid var(--cream-deep); position: sticky; top: 0; z-index: 100; }
+    .nav-logo { display: flex; flex-direction: column; line-height: 1; text-decoration: none; }
+    .logo-main { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; letter-spacing: 0.18em; color: var(--noir); }
+    .logo-main span { color: var(--gold); }
+    .logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--stone); margin-top: 3px; }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+    .nav-cta { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 11px 26px; border: 0.5px solid var(--noir); color: var(--noir); background: transparent; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s; }
+    .nav-cta:hover { background: var(--noir); color: var(--white); }
+
+    /* PAGE HERO */
+    .page-hero { background: var(--noir); padding: 96px 48px; text-align: center; }
+    .ph-eyebrow { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+    .ph-eyebrow::before, .ph-eyebrow::after { content: ''; display: block; width: 40px; height: 0.5px; background: var(--gold); }
+    .ph-title { font-family: 'Cormorant Garamond', serif; font-size: 58px; font-weight: 300; color: var(--white); line-height: 1.08; margin-bottom: 20px; }
+    .ph-title em { font-style: italic; color: var(--gold); }
+    .ph-body { font-size: 14px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.5); max-width: 560px; margin: 0 auto; }
+
+    /* MISSION PILLARS */
+    .mission { background: var(--cream); padding: 72px 48px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px; }
+    .mission-item { background: var(--white); padding: 40px 32px; border-top: 2px solid transparent; transition: border-color 0.2s; }
+    .mission-item:hover { border-top-color: var(--gold); }
+    .mi-icon { font-size: 22px; color: var(--gold); margin-bottom: 16px; }
+    .mi-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 300; color: var(--noir); margin-bottom: 10px; }
+    .mi-body { font-size: 12px; font-weight: 300; line-height: 1.75; color: var(--text-mid); }
+
+    /* FOUNDERS HEADER */
+    .founders-header { padding: 80px 48px 0; background: var(--white); }
+    .sec-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 300; color: var(--noir); line-height: 1.15; max-width: 560px; }
+    .sec-title em { font-style: italic; }
+
+    /* WHO WE ARE */
+    .who-we-are { padding: 72px 48px 0; background: var(--white); }
+    .wwa-body { font-size: 14px; font-weight: 300; line-height: 1.9; color: var(--text-mid); margin-top: 22px; max-width: 640px; }
+
+    /* FOUNDER BLOCKS */
+    .founder-block { display: grid; grid-template-columns: 1fr 1fr; min-height: 680px; margin-top: 48px; }
+    .founder-block.dark-bg { background: var(--noir); }
+
+    .founder-photo { background: var(--cream-deep); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; min-height: 580px; }
+    .founder-block.dark-bg .founder-photo { background: #161511; }
+    .photo-frame { width: 70%; aspect-ratio: 3/4; border: 0.5px solid var(--gold-light); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; overflow: hidden; }
+    .photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+    .founder-block.dark-bg .photo-frame { border-color: rgba(184,151,90,0.2); }
+    .photo-frame i { font-size: 44px; color: var(--gold-light); }
+    .founder-block.dark-bg .photo-frame i { color: rgba(184,151,90,0.3); }
+    .photo-frame p { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--stone); }
+    .founder-block.dark-bg .photo-frame p { color: rgba(255,255,255,0.2); }
+
+    .founder-badge { position: absolute; bottom: 32px; left: 32px; background: var(--white); padding: 14px 20px; border-left: 2px solid var(--gold); }
+    .founder-badge.right { left: auto; right: 32px; border-left: none; border-right: 2px solid var(--gold); }
+    .fb-name { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 300; color: var(--noir); margin: 0; }
+    .fb-cred { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-top: 3px; }
+
+    /* FOUNDER CONTENT */
+    .founder-content { padding: 72px 56px; display: flex; flex-direction: column; justify-content: center; background: var(--white); }
+    .founder-block.dark-bg .founder-content { background: var(--noir); }
+    .fc-eyebrow { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+    .fc-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--gold); }
+    .fc-name { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 300; color: var(--noir); line-height: 1.1; margin-bottom: 4px; }
+    .founder-block.dark-bg .fc-name { color: var(--white); }
+    .fc-credentials { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); margin-bottom: 24px; }
+    .founder-block.dark-bg .fc-credentials { color: rgba(255,255,255,0.35); }
+    .fc-quote { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-style: italic; font-weight: 300; color: var(--gold); line-height: 1.55; border-left: 2px solid var(--gold); padding-left: 20px; margin-bottom: 28px; }
+    .fc-body { font-size: 13px; font-weight: 300; line-height: 1.9; color: var(--text-mid); margin-bottom: 16px; }
+    .founder-block.dark-bg .fc-body { color: rgba(255,255,255,0.55); }
+    .fc-body:last-of-type { margin-bottom: 28px; }
+
+    /* TIMELINE */
+    .career-timeline { margin-bottom: 28px; border-top: 0.5px solid var(--cream-deep); }
+    .founder-block.dark-bg .career-timeline { border-top-color: rgba(255,255,255,0.08); }
+    .ct-row { display: flex; gap: 16px; align-items: flex-start; padding: 12px 0; border-bottom: 0.5px solid var(--cream-deep); }
+    .founder-block.dark-bg .ct-row { border-bottom-color: rgba(255,255,255,0.08); }
+    .ct-year { font-size: 10px; letter-spacing: 0.1em; color: var(--gold); min-width: 70px; padding-top: 2px; }
+    .ct-role { font-size: 12px; color: var(--text-dark); font-weight: 400; margin: 0; }
+    .founder-block.dark-bg .ct-role { color: rgba(255,255,255,0.75); }
+    .ct-org { font-size: 11px; color: var(--stone); font-weight: 300; margin: 2px 0 0; }
+    .founder-block.dark-bg .ct-org { color: rgba(255,255,255,0.35); }
+
+    /* PILLS */
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .pill { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 14px; border: 0.5px solid var(--cream-deep); color: var(--text-mid); background: var(--cream); }
+    .founder-block.dark-bg .pill { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1); color: rgba(255,255,255,0.45); }
+
+    .btn-gold { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 12px 28px; background: var(--gold); color: var(--noir); border: none; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s; align-self: flex-start; }
+    .btn-gold:hover { background: var(--gold-light); }
+
+    /* DIVIDER */
+    .svc-divider { height: 0.5px; background: var(--cream-deep); margin: 0 48px; }
+
+    /* TCU ORIGIN STORY */
+    .origin-story { background: #4D1979; padding: 80px 48px; }
+    .origin-top { max-width: 640px; margin: 0 0 48px; }
+    .os-eyebrow { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #E2D0A6; margin-bottom: 16px; display: flex; align-items: center; gap: 12px; }
+    .os-eyebrow::before { content: ''; display: block; width: 28px; height: 0.5px; background: #E2D0A6; }
+    .os-title { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 300; color: #ffffff; line-height: 1.1; margin-bottom: 24px; }
+    .os-title em { font-style: italic; color: #E2D0A6; }
+    .os-body { font-size: 13px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.75); margin-bottom: 16px; }
+    .os-quote { background: rgba(255,255,255,0.07); border-left: 2px solid #E2D0A6; padding: 20px 24px; margin-top: 8px; }
+    .os-quote p { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-style: italic; font-weight: 300; color: rgba(255,255,255,0.9); line-height: 1.6; margin: 0 0 10px; }
+    .os-quote span { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.45); }
+    .os-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; }
+    .os-stat { background: rgba(255,255,255,0.07); padding: 28px 24px; border-top: 2px solid rgba(255,255,255,0.15); text-align: center; transition: border-color 0.2s; }
+    .os-stat:hover { border-top-color: #E2D0A6; }
+    .os-stat-num { font-family: 'Cormorant Garamond', serif; font-size: 42px; font-weight: 300; color: #E2D0A6; line-height: 1; }
+    .os-stat-lbl { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-top: 8px; line-height: 1.5; }
+
+    /* VALUES */
+    .values-section { padding: 80px 48px; background: var(--white); text-align: center; }
+    .vs-title { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 300; color: var(--noir); line-height: 1.12; margin-bottom: 48px; }
+    .vs-title em { font-style: italic; color: var(--gold); }
+    .values-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; }
+    .value { background: var(--cream); padding: 36px 28px; border-bottom: 2px solid transparent; transition: border-color 0.2s; }
+    .value:hover { border-bottom-color: var(--gold); }
+    .val-icon { font-size: 20px; color: var(--gold); margin-bottom: 14px; }
+    .val-name { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; color: var(--noir); margin-bottom: 8px; }
+    .val-body { font-size: 12px; font-weight: 300; line-height: 1.7; color: var(--text-mid); }
+
+    /* CTA */
+    .cta-bar { background: var(--noir); padding: 88px 48px; text-align: center; }
+    .cta-title { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 14px; }
+    .cta-title em { font-style: italic; color: var(--gold); }
+    .cta-sub { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.45); margin-bottom: 40px; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; }
+    .btn-outline { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 13px 30px; background: transparent; color: var(--white); border: 0.5px solid rgba(255,255,255,0.3); cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s; }
+    .btn-outline:hover { border-color: var(--white); }
+
+    /* FOOTER */
+    footer { background: #0a0a09; padding: 56px 48px 24px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; }
+    .footer-logo-main { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 300; letter-spacing: 0.18em; color: var(--white); }
+    .footer-logo-main span { color: var(--gold); }
+    .footer-logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-top: 3px; }
+    .footer-tagline { font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.35); margin-top: 12px; line-height: 1.8; }
+    .fcol h4 { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .fcol a { display: block; font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.45); text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
+    .fcol a:hover { color: var(--white); }
+    .footer-bottom { border-top: 0.5px solid rgba(255,255,255,0.08); margin-top: 40px; padding-top: 20px; grid-column: 1 / -1; display: flex; justify-content: space-between; }
+    .footer-bottom p { font-size: 10px; color: rgba(255,255,255,0.25); letter-spacing: 0.06em; }
+
+    /* BOOKING MODAL */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; background: rgba(15,15,14,0.86);
+      z-index: 1000; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: var(--white); width: 100%; max-width: 460px; max-height: 90vh;
+      overflow-y: auto; padding: 48px 44px; position: relative; border-top: 2px solid var(--gold);
+    }
+    .modal-close {
+      position: absolute; top: 18px; right: 18px; width: 32px; height: 32px;
+      background: none; border: none; cursor: pointer; font-size: 20px; font-weight: 300;
+      color: var(--stone); line-height: 1; font-family: 'Jost', sans-serif; transition: color 0.2s;
+    }
+    .modal-close:hover { color: var(--noir); }
+    .modal-eyebrow {
+      font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+    }
+    .modal-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--gold); }
+    .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; color: var(--noir); line-height: 1.18; margin-bottom: 10px; }
+    .modal-sub { font-size: 12px; font-weight: 300; line-height: 1.75; color: var(--text-mid); margin-bottom: 32px; }
+    .form-group { margin-bottom: 22px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-label { display: block; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); margin-bottom: 8px; }
+    .form-input, .form-select {
+      width: 100%; font-family: 'Jost', sans-serif; font-size: 14px; font-weight: 300;
+      color: var(--text-dark); background: transparent; border: none; border-bottom: 0.5px solid var(--cream-deep);
+      padding: 8px 2px; outline: none; transition: border-color 0.2s; border-radius: 0; appearance: none;
+    }
+    .form-select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238a8680'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 4px center; }
+    .form-input:focus, .form-select:focus { border-bottom-color: var(--gold); }
+    .form-input::placeholder { color: var(--stone); }
+    .form-note { font-size: 10px; font-weight: 300; line-height: 1.7; color: var(--stone); margin: -6px 0 22px; }
+    .modal-submit {
+      width: 100%; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 16px 0; background: var(--gold); color: var(--noir); border: none;
+      cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .modal-submit:hover { background: var(--gold-light); }
+    .modal-email-link { display: block; text-align: center; text-decoration: none; }
+
+
+    /* SMS CONSENT + LEGAL */
+    .form-check { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; }
+    .form-check input { margin-top: 3px; width: 15px; height: 15px; flex-shrink: 0; accent-color: var(--gold); }
+    .form-check label { font-size: 10.5px; font-weight: 300; line-height: 1.65; color: var(--text-mid); }
+    .form-check a, .form-note a { color: var(--gold); }
+    .sms-group { border-top: 0.5px solid var(--cream-deep); padding-top: 18px; margin-bottom: 8px; }
+    .footer-disclaimer { grid-column: 1 / -1; font-size: 10px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.3); margin-top: 32px; max-width: 860px; }
+    .footer-bottom a { color: rgba(255,255,255,0.35); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--white); }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      .page-hero { padding: 64px 24px; }
+      .ph-title { font-size: 38px; }
+      .mission { grid-template-columns: 1fr; padding: 48px 24px; }
+      .who-we-are { padding: 48px 24px 0; }
+      .founders-header { padding: 56px 24px 0; }
+      .founder-block { grid-template-columns: 1fr; margin-top: 32px; }
+      .founder-block.dark-bg .founder-photo { order: -1; }
+      .founder-content { padding: 48px 24px; }
+      .fc-name { font-size: 28px; }
+      .origin-story { padding: 56px 24px; }
+      .os-stats { grid-template-columns: 1fr; }
+      .values-grid { grid-template-columns: 1fr 1fr; }
+      .values-section, .cta-bar { padding: 64px 24px; }
+      footer { grid-template-columns: 1fr 1fr; padding: 40px 24px 20px; }
+      .modal-box { padding: 40px 26px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-main"><span>Á</span>LTEVÉ</div>
+      <div class="logo-sub">Aesthetics · Fort Worth</div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="before-after.html">Results</a></li>
+      <li><a href="#" onclick="openContactModal(); return false;">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="openBookingModal()">Book a consult</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <p class="ph-eyebrow">Our story</p>
+    <h1 class="ph-title">Behind every treatment<br>is a provider who <em>truly cares.</em></h1>
+    <p class="ph-body">Altevé Aesthetics was founded by Karla Padilla, MSN, RN, on a simple belief: that world-class clinical expertise and a luxury patient experience belong in the same room. Meet your provider.</p>
+  </section>
+
+  <!-- MISSION PILLARS -->
+  <section class="mission">
+    <div class="mission-item">
+      <div class="mi-icon"><i class="ti ti-shield-check" aria-hidden="true"></i></div>
+      <h3 class="mi-title">Clinical Safety First</h3>
+      <p class="mi-body">Every protocol at Altevé is grounded in evidence-based practice and delivered under licensed medical oversight. We never compromise patient safety.</p>
+    </div>
+    <div class="mission-item">
+      <div class="mi-icon"><i class="ti ti-user-heart" aria-hidden="true"></i></div>
+      <h3 class="mi-title">Patient-Centered Care</h3>
+      <p class="mi-body">We listen before we treat. Your anatomy, goals, and lifestyle guide every decision — never a one-size-fits-all protocol.</p>
+    </div>
+    <div class="mission-item">
+      <div class="mi-icon"><i class="ti ti-sparkles" aria-hidden="true"></i></div>
+      <h3 class="mi-title">Natural Results Only</h3>
+      <p class="mi-body">Our philosophy is rooted in enhancing what's already there — artful, refreshed results that look like you on your best day.</p>
+    </div>
+  </section>
+
+  <!-- WHO WE ARE -->
+  <section class="who-we-are">
+    <p class="sec-label">Who we are</p>
+    <h2 class="sec-title">A diverse clinical path, <em>one natural result.</em></h2>
+    <p class="wwa-body">Karla's clinical background is genuinely diverse — ICU, surgical and post-surgical care, labor and delivery, pediatrics, ophthalmic nursing, and years inside the global medical device industry. That range gives her a deeper read on anatomy, healing, and what natural actually looks like across different faces, skin types, and ages. It's also why Altevé specializes in results that look like you, only rested: a conservative, anatomy-first technique that enhances your features instead of erasing them, with every plan built around your face — never a one-size-fits-all script.</p>
+  </section>
+
+  <!-- FOUNDERS HEADER -->
+  <div class="founders-header">
+    <p class="sec-label">Meet the founder</p>
+    <h2 class="sec-title">The expertise and <em>heart</em> behind Altevé.</h2>
+  </div>
+
+  <!-- KARLA -->
+  <div class="founder-block dark-bg">
+    <div class="founder-content">
+      <p class="fc-eyebrow">Founder &amp; Lead Injector</p>
+      <h2 class="fc-name">Karla Padilla,<br>MSN, RN</h2>
+      <p class="fc-credentials">MSN · Texas Christian University</p>
+      <p class="fc-quote">"My mission is to help every patient feel confident, empowered, and radiant — in a way that is entirely, authentically theirs."</p>
+      <p class="fc-body">
+        Karla Padilla is a Registered Nurse with a Master of Science in Nursing from Texas Christian University. Her nursing experience spans the ICU, post-surgical care, labor and delivery, pediatrics, and ophthalmic care — giving her a clinical foundation few aesthetic providers can match.
+      </p>
+      <p class="fc-body">
+        At Altevé, Karla brings that same rigor to aesthetic medicine. Known for her meticulous attention to detail, individualized treatment plans, and deeply compassionate approach, she believes that natural-looking results begin with truly understanding the person behind the face. Her goal is simple: to help every client leave feeling like the most confident, refreshed version of themselves.
+      </p>
+
+      <button class="btn-gold" onclick="openBookingModal(null, 'Karla Padilla')">Book with Karla</button>
+    </div>
+    <div class="founder-photo">
+      <div class="photo-frame">
+        <img src="images/karla-padilla.jpg" alt="Karla Padilla, MSN, RN, Founder of Altevé Aesthetics">
+      </div>
+      <div class="founder-badge right">
+        <p class="fb-name">Karla Padilla</p>
+        <p class="fb-cred">MSN, RN · Founder</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW ALTEVÉ BEGAN — TCU ORIGIN STORY -->
+  <section class="origin-story">
+    <div class="origin-top">
+
+      <div>
+        <p class="os-eyebrow">How Altevé began</p>
+        <h2 class="os-title">One Frog.<br>One <em>calling.</em></h2>
+        <p class="os-body">
+          Karla earned her Master of Science in Nursing from Texas Christian University right here in Fort Worth, while building a career defined by clinical rigor, regulatory precision, and an uncompromising commitment to patient safety. Altevé is where that career and her calling meet.
+        </p>
+        <div class="os-quote">
+          <p>"I knew what world-class clinical care looked like from the inside. I built Altevé so Fort Worth could experience it from the outside."</p>
+          <span>— Karla Padilla, MSN, RN, Founder</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="os-stats">
+      <div class="os-stat">
+        <div class="os-stat-num">RN</div>
+        <div class="os-stat-lbl">Nurse-led care from consult to follow-up</div>
+      </div>
+      <div class="os-stat">
+        <div class="os-stat-num">TCU</div>
+        <div class="os-stat-lbl">MSN graduate &amp; proud Fort Worth community member</div>
+      </div>
+      <div class="os-stat">
+        <div class="os-stat-num">1</div>
+        <div class="os-stat-lbl">Mission: elevate the standard of care in DFW</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values-section">
+    <p class="sec-label" style="text-align:center;margin-bottom:14px;">What we stand for</p>
+    <h2 class="vs-title">Every decision guided<br>by <em>these values.</em></h2>
+    <div class="values-grid">
+      <div class="value">
+        <div class="val-icon"><i class="ti ti-heart" aria-hidden="true"></i></div>
+        <h3 class="val-name">Compassion</h3>
+        <p class="val-body">We treat every client as a whole person — not a treatment slot. Empathy is built into every interaction.</p>
+      </div>
+      <div class="value">
+        <div class="val-icon"><i class="ti ti-microscope" aria-hidden="true"></i></div>
+        <h3 class="val-name">Precision</h3>
+        <p class="val-body">Clinical expertise and artistic detail are not separate disciplines at Altevé — they are one and the same.</p>
+      </div>
+      <div class="value">
+        <div class="val-icon"><i class="ti ti-lock" aria-hidden="true"></i></div>
+        <h3 class="val-name">Integrity</h3>
+        <p class="val-body">We only recommend what serves you. No upselling, no pressure — just honest, professional guidance.</p>
+      </div>
+      <div class="value">
+        <div class="val-icon"><i class="ti ti-award" aria-hidden="true"></i></div>
+        <h3 class="val-name">Excellence</h3>
+        <p class="val-body">From first consultation to final follow-up, every detail of the Altevé experience is intentional and elevated.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-bar">
+    <h2 class="cta-title">Ready to meet<br><em>your provider?</em></h2>
+    <p class="cta-sub">Every journey begins with a complimentary, no-pressure consultation with Karla.</p>
+    <div class="cta-btns">
+      <button class="btn-gold" onclick="openBookingModal()">Book your free consult</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="fcol">
+      <div class="footer-logo-main"><span>Á</span>LTEVÉ</div>
+      <div class="footer-logo-sub">Aesthetics · Fort Worth</div>
+      <p class="footer-tagline">Luxury clinical aesthetics<br>near Downtown Fort Worth, TX</p>
+    </div>
+    <div class="fcol">
+      <h4>Services</h4>
+      <a href="services.html">Neurotoxins</a>
+      <a href="services.html">Dermal Fillers</a>
+      <a href="services.html">Medical Skincare</a>
+      <a href="services.html">Skin Rejuvenation</a>
+    </div>
+    <div class="fcol">
+      <h4>Studio</h4>
+      <a href="about.html">About Us</a>
+      <a href="about.html">Our Philosophy</a>
+      <a href="before-after.html">Before & After</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="fcol">
+      <h4>Connect</h4>
+      <a href="#" onclick="openBookingModal(); return false;">Book a Consult</a>
+      <a href="https://www.instagram.com/alteveeasthetics/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" onclick="openContactModal(); return false;">Contact</a>
+    </div>
+    <p class="footer-disclaimer">Individual results vary and are not guaranteed. All treatments require a consultation to determine candidacy. Information on this website is for general educational purposes and is not a substitute for medical advice, diagnosis, or treatment. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners.</p>
+    <div class="footer-bottom">
+      <p>© 2026 Alteve Aesthetics LLC · Fort Worth, TX · All rights reserved</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookingModal" onclick="if(event.target===this) closeBookingModal()">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" onclick="closeBookingModal()" aria-label="Close">&times;</button>
+      <p class="modal-eyebrow">Request a consultation</p>
+      <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
+      <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your complimentary consultation.</p>
+      <form id="bookingForm" onsubmit="submitBookingForm(event)">
+        <div class="form-group">
+          <label class="form-label" for="bf-name">Full name</label>
+          <input class="form-input" type="text" id="bf-name" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="bf-email">Email</label>
+            <input class="form-input" type="email" id="bf-email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bf-phone">Phone</label>
+            <input class="form-input" type="tel" id="bf-phone" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-treatment">Desired treatment</label>
+          <select class="form-select" id="bf-treatment" required>
+            <option value="" disabled selected>Select one</option>
+            <option>Neurotoxins</option>
+            <option>Dermal Fillers</option>
+            <option>Medical Skincare</option>
+            <option>Skin Rejuvenation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="sms-group">
+          <div class="form-check">
+            <input type="checkbox" id="bf-sms-care">
+            <label for="bf-sms-care">Yes, I agree to receive appointment-related text messages (confirmations, reminders, and follow-ups) from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Optional.</label>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="bf-sms-promo">
+            <label for="bf-sms-promo">Yes, I agree to receive promotional and marketing text messages from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. Optional.</label>
+          </div>
+        </div>
+        <p class="form-note">By submitting, you agree to our <a href="terms.html" target="_blank">Terms of Service</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. Tapping Complete sends these details directly to Altevé.</p>
+        <button type="submit" class="modal-submit">Complete</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div class="modal-overlay" id="contactModal" onclick="if(event.target===this) closeContactModal()">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+      <button class="modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
+      <p class="modal-eyebrow">Get in touch</p>
+      <h2 class="modal-title" id="contactModalTitle">We'd love to hear from you.</h2>
+      <p class="modal-sub">For questions, scheduling changes, or anything else, reach us directly and we'll respond as soon as we can.</p>
+      <a class="modal-submit modal-email-link" href="mailto:alteveaesthetics@gmail.com">Email alteveaesthetics@gmail.com</a>
+    </div>
+  </div>
+
+  <script>
+    function openBookingModal(presetTreatment, presetNote) {
+      document.getElementById('bookingModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+
+      var form = document.getElementById('bookingForm');
+      form.reset();
+      form.style.display = 'block';
+      form.setAttribute('data-note', presetNote || '');
+
+      var submitBtn = form.querySelector('.modal-submit');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Complete';
+
+      document.getElementById('modalTitle').textContent = "Let's plan your visit.";
+      var sub = document.getElementById('modalSub');
+      sub.textContent = presetNote
+        ? 'Share a few details and we will follow up to schedule your visit with ' + presetNote + '.'
+        : 'Share a few details and we will follow up to schedule your complimentary consultation.';
+      document.getElementById('bf-treatment').value = presetTreatment || '';
+    }
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function openContactModal() {
+      document.getElementById('contactModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeContactModal() {
+      document.getElementById('contactModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeBookingModal(); closeContactModal(); }
+    });
+    function submitBookingForm(e) {
+      e.preventDefault();
+      var form = document.getElementById('bookingForm');
+      var name = document.getElementById('bf-name').value.trim();
+      var email = document.getElementById('bf-email').value.trim();
+      var phone = document.getElementById('bf-phone').value.trim();
+      var treatment = document.getElementById('bf-treatment').value;
+      var note = form.getAttribute('data-note');
+      var smsCare = document.getElementById('bf-sms-care').checked ? 'Yes' : 'No';
+      var smsPromo = document.getElementById('bf-sms-promo').checked ? 'Yes' : 'No';
+      var consentTime = new Date().toISOString();
+
+      var subjectName = note || treatment || 'Consultation';
+      var subject = 'New Consultation Request — ' + subjectName;
+      var bodyLines = [
+        'Name: ' + name,
+        'Email: ' + email,
+        'Phone: ' + phone,
+        'Desired Treatment: ' + treatment,
+        'SMS Consent (Appointments): ' + smsCare,
+        'SMS Consent (Promotional): ' + smsPromo,
+        'Consent Timestamp (UTC): ' + consentTime,
+        'Consent Page: ' + window.location.href
+      ];
+      if (note) bodyLines.push('Requested Provider: ' + note);
+
+      var submitBtn = form.querySelector('.modal-submit');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      var payload = {
+        Name: name,
+        'Email Address': email,
+        Phone: phone,
+        'Desired Treatment': treatment,
+        'Requested Provider': note || 'N/A',
+        'SMS Consent (Appointments)': smsCare,
+        'SMS Consent (Promotional)': smsPromo,
+        'Consent Timestamp (UTC)': consentTime,
+        'Consent Page': window.location.href,
+        _subject: subject,
+        _template: 'table',
+        _captcha: 'false',
+        _replyto: email
+      };
+
+      fetch('https://formsubmit.co/ajax/alteveaesthetics@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          return res.json();
+        })
+        .then(function () {
+          form.style.display = 'none';
+          document.getElementById('modalTitle').textContent = "You're all set.";
+          document.getElementById('modalSub').textContent = "Thank you — we've received your request and will reach out shortly to confirm your visit.";
+        })
+        .catch(function () {
+          // Email service unavailable — fall back to opening the visitor's own email app
+          var body = encodeURIComponent(bodyLines.join('\n'));
+          window.location.href = 'mailto:alteveaesthetics@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Complete';
+        });
+    }
+  </script>
+
+</body>
+</html>

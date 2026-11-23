@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service | Altevé Aesthetics · Fort Worth, TX</title>
+  <meta name="description" content="Terms of Service for Altevé Aesthetics, including text messaging program terms and medical disclaimers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --noir: #0f0f0e;
+      --gold: #B8975A;
+      --gold-light: #DFC99A;
+      --cream: #F6F2EC;
+      --cream-deep: #EDE5D8;
+      --stone: #8a8680;
+      --white: #FFFFFF;
+      --text-dark: #1c1a17;
+      --text-mid: #5e5a54;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--white); color: var(--text-dark); overflow-x: hidden; }
+
+    /* NAV */
+    nav { display: flex; align-items: center; justify-content: space-between; padding: 26px 48px; background: var(--white); border-bottom: 0.5px solid var(--cream-deep); position: sticky; top: 0; z-index: 100; }
+    .nav-logo { display: flex; flex-direction: column; line-height: 1; text-decoration: none; }
+    .logo-main { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; letter-spacing: 0.18em; color: var(--noir); }
+    .logo-main span { color: var(--gold); }
+    .logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--stone); margin-top: 3px; }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+    .nav-cta { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 11px 26px; border: 0.5px solid var(--noir); color: var(--noir); background: transparent; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s; }
+    .nav-cta:hover { background: var(--noir); color: var(--white); }
+
+    /* PAGE HERO */
+    .page-hero { background: var(--noir); padding: 96px 48px; text-align: center; }
+    .ph-eyebrow { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+    .ph-eyebrow::before, .ph-eyebrow::after { content: ''; display: block; width: 40px; height: 0.5px; background: var(--gold); }
+    .ph-title { font-family: 'Cormorant Garamond', serif; font-size: 58px; font-weight: 300; color: var(--white); line-height: 1.08; margin-bottom: 20px; }
+    .ph-title em { font-style: italic; color: var(--gold); }
+    .ph-body { font-size: 14px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.5); max-width: 560px; margin: 0 auto; }
+
+    /* GALLERY INTRO */
+    .ba-intro { padding: 72px 48px 0; }
+    .sec-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 300; color: var(--noir); line-height: 1.15; max-width: 560px; }
+    .sec-title em { font-style: italic; }
+    .ba-note { font-size: 13px; font-weight: 300; line-height: 1.85; color: var(--text-mid); max-width: 620px; margin-top: 18px; }
+
+    /* GALLERY GRID */
+    .ba-grid { padding: 48px 48px 96px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px 32px; }
+    .ba-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--cream-deep); }
+    .ba-photo { aspect-ratio: 4/5; background: var(--cream-deep); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; position: relative; overflow: hidden; }
+    .ba-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .ba-photo-tag { position: absolute; top: 12px; left: 12px; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase; background: var(--white); color: var(--noir); padding: 5px 10px; }
+    .ba-photo i { font-size: 30px; color: var(--gold-light); }
+    .ba-photo p { font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); }
+    .ba-caption { padding: 18px 2px 0; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .ba-treatment { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+    .ba-desc { font-size: 12px; font-weight: 300; line-height: 1.7; color: var(--text-mid); }
+
+    /* CTA */
+    .cta-bar { background: var(--noir); padding: 88px 48px; text-align: center; }
+    .cta-title { font-family: 'Cormorant Garamond', serif; font-size: 48px; font-weight: 300; color: var(--white); line-height: 1.1; margin-bottom: 14px; }
+    .cta-title em { font-style: italic; color: var(--gold); }
+    .cta-sub { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.45); margin-bottom: 40px; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; }
+    .btn-gold { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 13px 30px; background: var(--gold); color: var(--noir); border: none; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s; }
+    .btn-gold:hover { background: var(--gold-light); }
+
+    /* FOOTER */
+    footer { background: #0a0a09; padding: 56px 48px 24px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; }
+    .footer-logo-main { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 300; letter-spacing: 0.18em; color: var(--white); }
+    .footer-logo-main span { color: var(--gold); }
+    .footer-logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-top: 3px; }
+    .footer-tagline { font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.35); margin-top: 12px; line-height: 1.8; }
+    .fcol h4 { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .fcol a { display: block; font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.45); text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
+    .fcol a:hover { color: var(--white); }
+    .footer-bottom { border-top: 0.5px solid rgba(255,255,255,0.08); margin-top: 40px; padding-top: 20px; grid-column: 1 / -1; display: flex; justify-content: space-between; }
+    .footer-bottom p { font-size: 10px; color: rgba(255,255,255,0.25); letter-spacing: 0.06em; }
+
+    /* BOOKING MODAL */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; background: rgba(15,15,14,0.86);
+      z-index: 1000; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: var(--white); width: 100%; max-width: 460px; max-height: 90vh;
+      overflow-y: auto; padding: 48px 44px; position: relative; border-top: 2px solid var(--gold);
+    }
+    .modal-close {
+      position: absolute; top: 18px; right: 18px; width: 32px; height: 32px;
+      background: none; border: none; cursor: pointer; font-size: 20px; font-weight: 300;
+      color: var(--stone); line-height: 1; font-family: 'Jost', sans-serif; transition: color 0.2s;
+    }
+    .modal-close:hover { color: var(--noir); }
+    .modal-eyebrow {
+      font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+    }
+    .modal-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--gold); }
+    .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; color: var(--noir); line-height: 1.18; margin-bottom: 10px; }
+    .modal-sub { font-size: 12px; font-weight: 300; line-height: 1.75; color: var(--text-mid); margin-bottom: 32px; }
+    .form-group { margin-bottom: 22px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-label { display: block; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); margin-bottom: 8px; }
+    .form-input, .form-select {
+      width: 100%; font-family: 'Jost', sans-serif; font-size: 14px; font-weight: 300;
+      color: var(--text-dark); background: transparent; border: none; border-bottom: 0.5px solid var(--cream-deep);
+      padding: 8px 2px; outline: none; transition: border-color 0.2s; border-radius: 0; appearance: none;
+    }
+    .form-select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238a8680'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 4px center; }
+    .form-input:focus, .form-select:focus { border-bottom-color: var(--gold); }
+    .form-input::placeholder { color: var(--stone); }
+    .form-note { font-size: 10px; font-weight: 300; line-height: 1.7; color: var(--stone); margin: -6px 0 22px; }
+    .modal-submit {
+      width: 100%; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 16px 0; background: var(--gold); color: var(--noir); border: none;
+      cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .modal-submit:hover { background: var(--gold-light); }
+    .modal-email-link { display: block; text-align: center; text-decoration: none; }
+
+
+
+    /* LEGAL PAGES */
+    .legal { max-width: 760px; margin: 0 auto; padding: 72px 48px 96px; }
+    .legal .updated { font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--stone); margin-bottom: 36px; }
+    .legal h2 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 300; color: var(--noir); margin: 44px 0 14px; line-height: 1.2; }
+    .legal h3 { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 26px 0 10px; font-weight: 400; }
+    .legal p, .legal li { font-size: 14px; font-weight: 300; line-height: 1.85; color: var(--text-mid); }
+    .legal p { margin-bottom: 14px; }
+    .legal ul { margin: 0 0 16px 20px; }
+    .legal li { margin-bottom: 6px; }
+    .legal a { color: var(--gold); }
+    .legal strong { font-weight: 500; color: var(--text-dark); }
+    .legal .callout { background: var(--cream); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 20px 0; }
+    .legal .callout p:last-child { margin-bottom: 0; }
+    @media (max-width: 768px) { .legal { padding: 48px 24px 64px; } .legal h2 { font-size: 24px; } }
+
+    /* SMS CONSENT + LEGAL */
+    .form-check { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; }
+    .form-check input { margin-top: 3px; width: 15px; height: 15px; flex-shrink: 0; accent-color: var(--gold); }
+    .form-check label { font-size: 10.5px; font-weight: 300; line-height: 1.65; color: var(--text-mid); }
+    .form-check a, .form-note a { color: var(--gold); }
+    .sms-group { border-top: 0.5px solid var(--cream-deep); padding-top: 18px; margin-bottom: 8px; }
+    .footer-disclaimer { grid-column: 1 / -1; font-size: 10px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.3); margin-top: 32px; max-width: 860px; }
+    .footer-bottom a { color: rgba(255,255,255,0.35); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--white); }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      .page-hero { padding: 64px 24px; }
+      .ph-title { font-size: 38px; }
+      .ba-intro { padding: 48px 24px 0; }
+      .ba-grid { padding: 32px 24px 64px; grid-template-columns: 1fr; gap: 40px; }
+      .cta-bar { padding: 64px 24px; }
+      footer { grid-template-columns: 1fr 1fr; padding: 40px 24px 20px; }
+      .modal-box { padding: 40px 26px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <div class="logo-main"><span>Á</span>LTEVÉ</div>
+      <div class="logo-sub">Aesthetics · Fort Worth</div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="before-after.html">Results</a></li>
+      <li><a href="#" onclick="openContactModal(); return false;">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="openBookingModal()">Book a consult</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <p class="ph-eyebrow">Legal</p>
+    <h1 class="ph-title">Terms of <em>Service</em></h1>
+    <p class="ph-body">The terms that apply to our website, consultation requests, and text messaging program.</p>
+  </section>
+
+  <main class="legal">
+    <p class="updated">Effective date: November 22, 2026</p>
+
+    <p>These Terms of Service ("Terms") govern your use of alteveaesthetics.com (the "Site") and our text messaging program, operated by Alteve Aesthetics LLC, doing business as Altevé Aesthetics ("Altevé," "we," "us," or "our"). By using the Site or submitting a form, you agree to these Terms and to our <a href="privacy.html">Privacy Policy</a>.</p>
+
+    <h2>Not medical advice</h2>
+    <p>Content on this Site is for general educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment, and using the Site does not create a provider–patient relationship. Every treatment requires an in-person consultation and health history review to determine whether it is appropriate for you. If you have a medical emergency, call 911.</p>
+
+    <h2>Results and photos</h2>
+    <p>Individual results vary and are not guaranteed. Before-and-after photos show actual clients who gave written consent. They are examples, not a promise of the outcome you will receive. Your results depend on factors such as anatomy, skin type, health history, and aftercare.</p>
+
+    <h2>Consultation requests and appointments</h2>
+    <p>Submitting a form is a request, not a confirmed appointment. We will contact you to confirm. Pricing, deposits, cancellations, and late arrivals are governed by the policies provided when you book.</p>
+
+    <h2 id="sms">Text messaging program terms</h2>
+    <p><strong>Program:</strong> Altevé Aesthetics client messaging. With your consent, we send appointment messages (confirmations, reminders, rescheduling notices, and follow-ups) and, only if you separately opt in, promotional messages (offers, events, and news).</p>
+    <ul>
+      <li><strong>How to opt in:</strong> check the appointment and/or promotional box on our booking form, or give consent in person or through our booking platform. Each type of message is optional and selected separately.</li>
+      <li><strong>Message frequency:</strong> varies based on your appointments and preferences.</li>
+      <li><strong>Cost:</strong> message and data rates may apply, according to your mobile plan.</li>
+      <li><strong>Opt out:</strong> reply <strong>STOP</strong> to any message. You'll receive one confirmation and no further messages unless you opt in again. You can also opt out by emailing us.</li>
+      <li><strong>Help:</strong> reply <strong>HELP</strong> to any message, or email <a href="mailto:alteveaesthetics@gmail.com">alteveaesthetics@gmail.com</a>.</li>
+      <li><strong>Not a condition of purchase:</strong> you do not have to agree to receive text messages to book or receive any service.</li>
+      <li><strong>Carriers:</strong> mobile carriers are not liable for delayed or undelivered messages.</li>
+      <li><strong>Privacy:</strong> mobile numbers and SMS consent are never shared with third parties or affiliates for marketing purposes. See our <a href="privacy.html">Privacy Policy</a>.</li>
+    </ul>
+
+    <h2>Acceptable use</h2>
+    <p>You agree to provide accurate information, to submit forms only for yourself or with the permission of the person you're booking for, and not to misuse, disrupt, or attempt to gain unauthorized access to the Site.</p>
+
+    <h2>Intellectual property</h2>
+    <p>The Altevé name, logo, text, photos, and design of this Site belong to Alteve Aesthetics LLC or are used with permission, and may not be copied or reused without our written consent. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners and are referenced only to describe the products we use.</p>
+
+    <h2>Third-party links and services</h2>
+    <p>The Site may link to or rely on third-party services, such as social media, scheduling, and payment platforms. We are not responsible for their content or practices, and their own terms and privacy policies apply.</p>
+
+    <h2>Disclaimers and limitation of liability</h2>
+    <p>The Site is provided "as is" and "as available," without warranties of any kind to the extent permitted by law. To the fullest extent permitted by law, Altevé is not liable for indirect, incidental, or consequential damages arising from your use of the Site. Nothing in these Terms limits any liability that cannot be limited under applicable law.</p>
+
+    <h2>Governing law</h2>
+    <p>These Terms are governed by the laws of the State of Texas, without regard to its conflict-of-law rules. Any dispute relating to these Terms or the Site will be brought in the state or federal courts located in Tarrant County, Texas.</p>
+
+    <h2>Changes to these Terms</h2>
+    <p>We may update these Terms from time to time. The effective date at the top of this page shows when they were last revised. Continued use of the Site after changes means you accept the updated Terms.</p>
+
+    <h2>Contact us</h2>
+    <p><strong>Alteve Aesthetics LLC</strong> (doing business as Altevé Aesthetics)<br>
+Email: <a href="mailto:alteveaesthetics@gmail.com">alteveaesthetics@gmail.com</a><br>
+Mailing address for legal notices: 5900 Balcones Dr, Ste 100, Austin, TX 78731<br>
+<em>This is our registered agent's mailing address, not our treatment location. Our studio is located near Downtown Fort Worth, TX.</em></p>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="fcol">
+      <div class="footer-logo-main"><span>Á</span>LTEVÉ</div>
+      <div class="footer-logo-sub">Aesthetics · Fort Worth</div>
+      <p class="footer-tagline">Luxury clinical aesthetics<br>near Downtown Fort Worth, TX</p>
+    </div>
+    <div class="fcol">
+      <h4>Services</h4>
+      <a href="services.html">Neurotoxins</a>
+      <a href="services.html">Dermal Fillers</a>
+      <a href="services.html">Medical Skincare</a>
+      <a href="services.html">Skin Rejuvenation</a>
+    </div>
+    <div class="fcol">
+      <h4>Studio</h4>
+      <a href="about.html">About Us</a>
+      <a href="about.html">Our Philosophy</a>
+      <a href="before-after.html">Before & After</a>
+      <a href="#">Blog</a>
+    </div>
+    <div class="fcol">
+      <h4>Connect</h4>
+      <a href="#" onclick="openBookingModal(); return false;">Book a Consult</a>
+      <a href="https://www.instagram.com/alteveeasthetics/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" onclick="openContactModal(); return false;">Contact</a>
+    </div>
+    <p class="footer-disclaimer">Individual results vary and are not guaranteed. All treatments require a consultation to determine candidacy. Information on this website is for general educational purposes and is not a substitute for medical advice, diagnosis, or treatment. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners.</p>
+    <div class="footer-bottom">
+      <p>© 2026 Alteve Aesthetics LLC · Fort Worth, TX · All rights reserved</p>
+      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookingModal" onclick="if(event.target===this) closeBookingModal()">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" onclick="closeBookingModal()" aria-label="Close">&times;</button>
+      <p class="modal-eyebrow">Request a consultation</p>
+      <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
+      <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your complimentary consultation.</p>
+      <form id="bookingForm" onsubmit="submitBookingForm(event)">
+        <div class="form-group">
+          <label class="form-label" for="bf-name">Full name</label>
+          <input class="form-input" type="text" id="bf-name" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="bf-email">Email</label>
+            <input class="form-input" type="email" id="bf-email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bf-phone">Phone</label>
+            <input class="form-input" type="tel" id="bf-phone" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-treatment">Desired treatment</label>
+          <select class="form-select" id="bf-treatment" required>
+            <option value="" disabled selected>Select one</option>
+            <option>Neurotoxins</option>
+            <option>Dermal Fillers</option>
+            <option>Medical Skincare</option>
+            <option>Skin Rejuvenation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="sms-group">
+          <div class="form-check">
+            <input type="checkbox" id="bf-sms-care">
+            <label for="bf-sms-care">Yes, I agree to receive appointment-related text messages (confirmations, reminders, and follow-ups) from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Optional.</label>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="bf-sms-promo">
+            <label for="bf-sms-promo">Yes, I agree to receive promotional and marketing text messages from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. Optional.</label>
+          </div>
+        </div>
+        <p class="form-note">By submitting, you agree to our <a href="terms.html" target="_blank">Terms of Service</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. Tapping Complete sends these details directly to Altevé.</p>
+        <button type="submit" class="modal-submit">Complete</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div class="modal-overlay" id="contactModal" onclick="if(event.target===this) closeContactModal()">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+      <button class="modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
+      <p class="modal-eyebrow">Get in touch</p>
+      <h2 class="modal-title" id="contactModalTitle">We'd love to hear from you.</h2>
+      <p class="modal-sub">For questions, scheduling changes, or anything else, reach us directly and we'll respond as soon as we can.</p>
+      <a class="modal-submit modal-email-link" href="mailto:alteveaesthetics@gmail.com">Email alteveaesthetics@gmail.com</a>
+    </div>
+  </div>
+
+  <script>
+    function openBookingModal(presetTreatment, presetNote) {
+      document.getElementById('bookingModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+
+      var form = document.getElementById('bookingForm');
+      form.reset();
+      form.style.display = 'block';
+      form.setAttribute('data-note', presetNote || '');
+
+      var submitBtn = form.querySelector('.modal-submit');
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Complete';
+
+      document.getElementById('modalTitle').textContent = "Let's plan your visit.";
+      var sub = document.getElementById('modalSub');
+      sub.textContent = presetNote
+        ? 'Share a few details and we will follow up to schedule your visit with ' + presetNote + '.'
+        : 'Share a few details and we will follow up to schedule your complimentary consultation.';
+      document.getElementById('bf-treatment').value = presetTreatment || '';
+    }
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function openContactModal() {
+      document.getElementById('contactModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeContactModal() {
+      document.getElementById('contactModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closeBookingModal(); closeContactModal(); }
+    });
+    function submitBookingForm(e) {
+      e.preventDefault();
+      var form = document.getElementById('bookingForm');
+      var name = document.getElementById('bf-name').value.trim();
+      var email = document.getElementById('bf-email').value.trim();
+      var phone = document.getElementById('bf-phone').value.trim();
+      var treatment = document.getElementById('bf-treatment').value;
+      var note = form.getAttribute('data-note');
+      var smsCare = document.getElementById('bf-sms-care').checked ? 'Yes' : 'No';
+      var smsPromo = document.getElementById('bf-sms-promo').checked ? 'Yes' : 'No';
+      var consentTime = new Date().toISOString();
+
+      var subjectName = note || treatment || 'Consultation';
+      var subject = 'New Consultation Request — ' + subjectName;
+      var bodyLines = [
+        'Name: ' + name,
+        'Email: ' + email,
+        'Phone: ' + phone,
+        'Desired Treatment: ' + treatment,
+        'SMS Consent (Appointments): ' + smsCare,
+        'SMS Consent (Promotional): ' + smsPromo,
+        'Consent Timestamp (UTC): ' + consentTime,
+        'Consent Page: ' + window.location.href
+      ];
+      if (note) bodyLines.push('Requested Provider: ' + note);
+
+      var submitBtn = form.querySelector('.modal-submit');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      var payload = {
+        Name: name,
+        'Email Address': email,
+        Phone: phone,
+        'Desired Treatment': treatment,
+        'Requested Provider': note || 'N/A',
+        'SMS Consent (Appointments)': smsCare,
+        'SMS Consent (Promotional)': smsPromo,
+        'Consent Timestamp (UTC)': consentTime,
+        'Consent Page': window.location.href,
+        _subject: subject,
+        _template: 'table',
+        _captcha: 'false',
+        _replyto: email
+      };
+
+      fetch('https://formsubmit.co/ajax/alteveaesthetics@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error('Request failed');
+          return res.json();
+        })
+        .then(function () {
+          form.style.display = 'none';
+          document.getElementById('modalTitle').textContent = "You're all set.";
+          document.getElementById('modalSub').textContent = "Thank you — we've received your request and will reach out shortly to confirm your visit.";
+        })
+        .catch(function () {
+          // Email service unavailable — fall back to opening the visitor's own email app
+          var body = encodeURIComponent(bodyLines.join('\n'));
+          window.location.href = 'mailto:alteveaesthetics@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Complete';
+        });
+    }
+  </script>
+
+</body>
+</html>
