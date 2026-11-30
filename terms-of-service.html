@@ -526,32 +526,32 @@
       <p class="modal-eyebrow">Book a consultation</p>
       <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
       <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your consultation.</p>
-      <form id="bookingForm" onsubmit="submitSiteForm(event, 'booking')">
+      <form id="bookingForm" action="https://formsubmit.co/alteveaesthetics@gmail.com" method="POST" onsubmit="return prepSiteForm(this, 'bf')">
         <div class="form-row">
           <div class="form-group">
             <label class="form-label" for="bf-first">First name <span class="req">(required)</span></label>
-            <input class="form-input" type="text" id="bf-first" autocomplete="given-name" required>
+            <input class="form-input" type="text" id="bf-first" name="First Name" autocomplete="given-name" required>
           </div>
           <div class="form-group">
             <label class="form-label" for="bf-last">Last name <span class="req">(required)</span></label>
-            <input class="form-input" type="text" id="bf-last" autocomplete="family-name" required>
+            <input class="form-input" type="text" id="bf-last" name="Last Name" autocomplete="family-name" required>
           </div>
         </div>
         <div class="form-group">
           <label class="form-label" for="bf-email">Email <span class="req">(required)</span></label>
-          <input class="form-input" type="email" id="bf-email" autocomplete="email" required>
+          <input class="form-input" type="email" id="bf-email" name="email" autocomplete="email" required>
         </div>
         <div class="form-check">
-          <input type="checkbox" id="bf-news" name="news">
+          <input type="checkbox" id="bf-news">
           <label for="bf-news">Sign up for news and updates</label>
         </div>
         <div class="form-group">
           <label class="form-label" for="bf-phone">Phone <span class="opt">Not required</span></label>
-          <input class="form-input" type="tel" id="bf-phone" autocomplete="tel">
+          <input class="form-input" type="tel" id="bf-phone" name="Phone" autocomplete="tel">
         </div>
         <div class="form-group">
           <label class="form-label" for="bf-treatment">Desired treatment <span class="req">(required)</span></label>
-          <select class="form-select" id="bf-treatment" required>
+          <select class="form-select" id="bf-treatment" name="Desired Treatment" required>
             <option value="" disabled selected>Select one</option>
             <option>Neurotoxins (Botox, Dysport, Xeomin)</option>
             <option>Dermal Fillers</option>
@@ -561,14 +561,24 @@
         </div>
         <div class="form-group">
           <label class="form-label" for="bf-message">Message <span class="req">(optional)</span></label>
-          <textarea class="form-input form-textarea" id="bf-message" rows="3" ></textarea>
+          <textarea class="form-input form-textarea" id="bf-message" name="Message" rows="3" ></textarea>
         </div>
         <div class="form-check sms-check">
-          <input type="checkbox" id="bf-sms" name="sms">
+          <input type="checkbox" id="bf-sms">
           <label for="bf-sms">By checking this box, You agree to receive advertising and marketing communications, including promotional announcements and exclusive deals from Alteve Aesthetics LLC. Consent is not a condition of purchase. Message frequency may vary. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.</label>
         </div>
         <p class="form-links">View <a href="/terms-of-service" style="text-decoration: underline;">Terms of Service</a> and <a href="/privacy-policy" style="text-decoration: underline;">Privacy Policy</a>.</p>
-        <button type="submit" class="modal-submit">Request Consultation</button>
+        <input type="hidden" name="_subject" value="New Consultation Request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://alteveaesthetics.com/thank-you.html">
+        <input type="hidden" name="_autoresponse" value="Thank you for contacting Altevé Aesthetics. We have received your request and will reach out within one business day. If you need us sooner, call (773) 592-2558. Please do not reply with medical information. A copy of your submission is below.">
+        <input type="hidden" name="_honey" value="" style="display:none">
+        <input type="hidden" name="Form" value="Book A Consultation">
+        <input type="hidden" name="News &amp; Updates Opt-In" value="No">
+        <input type="hidden" name="SMS Marketing Consent" value="No">
+        <input type="hidden" name="Consent Timestamp (UTC)" value="">
+        <input type="hidden" name="Consent Page" value="">
+        <button type="submit" class="modal-submit" data-label="Request Consultation">Request Consultation</button>
       </form>
     </div>
   </div>
@@ -609,57 +619,25 @@
       document.body.style.overflow = '';
     }
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeBookingModal(); });
-    function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
-    function chk(id) { var el = document.getElementById(id); return el && el.checked ? 'Yes' : 'No'; }
-    function submitSiteForm(e, kind) {
-      e.preventDefault();
-      var p = kind === 'booking' ? 'bf' : 'cf';
-      var form = e.target;
-      var name = val(p + '-first') + ' ' + val(p + '-last');
-      var treatment = val(p + '-treatment');
-      var stamp = new Date().toISOString();
-      var subject = kind === 'booking'
-        ? 'New Consultation Request — ' + (treatment || 'Consultation')
-        : 'New Website Message — ' + name;
-      var payload = {
-        'First Name': val(p + '-first'),
-        'Last Name': val(p + '-last'),
-        'Email Address': val(p + '-email'),
-        'Phone': val(p + '-phone') || 'Not provided',
-        'Desired Treatment': treatment || 'N/A',
-        'Message': val(p + '-message') || 'N/A',
-        'News & Updates Opt-In': chk(p + '-news'),
-        'SMS Marketing Consent': chk(p + '-sms'),
-        'Consent Timestamp (UTC)': stamp,
-        'Consent Page': window.location.href,
-        _subject: subject,
-        _template: 'table',
-        _captcha: 'false',
-        _replyto: val(p + '-email')
-      };
-      var lines = Object.keys(payload).filter(function (k) { return k.charAt(0) !== '_'; }).map(function (k) { return k + ': ' + payload[k]; });
+    function prepSiteForm(form, p) {
+      var yes = function (id) { var el = document.getElementById(id); return el && el.checked ? 'Yes' : 'No'; };
+      var set = function (name, v) { var el = form.querySelector('input[name="' + name + '"]'); if (el) el.value = v; };
+      set('News & Updates Opt-In', yes(p + '-news'));
+      set('SMS Marketing Consent', yes(p + '-sms'));
+      set('Consent Timestamp (UTC)', new Date().toISOString());
+      set('Consent Page', window.location.href);
+      if (/^https?:/.test(window.location.origin)) set('_next', window.location.origin + '/thank-you.html');
+      var tr = document.getElementById(p + '-treatment');
+      var first = document.getElementById(p + '-first'), last = document.getElementById(p + '-last');
+      var who = (first ? first.value : '') + ' ' + (last ? last.value : '');
+      set('_subject', p === 'bf' ? 'New Consultation Request — ' + (tr ? tr.value : '') : 'New Website Message — ' + who);
       var btn = form.querySelector('button[type=submit]');
-      var original = btn.textContent;
-      btn.disabled = true; btn.textContent = 'Sending…';
-      fetch('https://formsubmit.co/ajax/' + SITE_EMAIL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload)
-      })
-        .then(function (res) { if (!res.ok) throw new Error('Request failed'); return res.json(); })
-        .then(function () {
-          form.style.display = 'none';
-          var done = form.parentElement.querySelector('.form-done');
-          if (kind === 'booking') {
-            document.getElementById('modalTitle').textContent = "You're all set.";
-            document.getElementById('modalSub').textContent = "Thank you. We've received your request and will reach out shortly to confirm your visit.";
-          } else if (done) { done.style.display = 'block'; }
-        })
-        .catch(function () {
-          window.location.href = 'mailto:' + SITE_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-          btn.disabled = false; btn.textContent = original;
-        });
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      return true;
     }
+    window.addEventListener('pageshow', function () {
+      document.querySelectorAll('form button[type=submit]').forEach(function (b) { b.disabled = false; b.textContent = b.getAttribute('data-label') || b.textContent.replace('Sending…', 'Submit'); });
+    });
   </script>
 
 </body>

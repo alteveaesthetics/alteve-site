@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You | Altevé Aesthetics</title>
+  <meta name="description" content="Thank you for contacting Altevé Aesthetics." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --noir: #0f0f0e;
+      --gold: #B8975A;
+      --gold-light: #DFC99A;
+      --cream: #F6F2EC;
+      --cream-deep: #EDE5D8;
+      --stone: #8a8680;
+      --white: #FFFFFF;
+      --text-dark: #1c1a17;
+      --text-mid: #5e5a54;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--white); color: var(--text-dark); overflow-x: hidden; }
+
+    /* ── NAV ── */
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 26px 48px; background: var(--white);
+      border-bottom: 0.5px solid var(--cream-deep);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-logo { display: flex; flex-direction: column; line-height: 1; text-decoration: none; }
+    .logo-main { font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 300; letter-spacing: 0.18em; color: var(--noir); }
+    .logo-main span { color: var(--gold); }
+    .logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--stone); margin-top: 3px; }
+    .nav-links { display: flex; gap: 36px; list-style: none; }
+    .nav-links a { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+    .nav-cta {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 11px 26px; border: 0.5px solid var(--noir);
+      color: var(--noir); background: transparent; cursor: pointer;
+      font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .nav-cta:hover { background: var(--noir); color: var(--white); }
+
+    /* ── PAGE HERO ── */
+    .page-hero {
+      background: var(--noir); padding: 80px 48px 72px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end;
+    }
+    .ph-eyebrow {
+      font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 20px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .ph-eyebrow::before { content: ''; display: block; width: 28px; height: 0.5px; background: var(--gold); }
+    .ph-title { font-family: 'Cormorant Garamond', serif; font-size: 56px; font-weight: 300; color: var(--white); line-height: 1.08; }
+    .ph-title em { font-style: italic; color: var(--gold); }
+    .ph-body { font-size: 14px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.5); margin-bottom: 32px; }
+    .btn-gold {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 13px 30px; background: var(--gold); color: var(--noir);
+      border: none; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .btn-gold:hover { background: var(--gold-light); }
+
+    /* ── SERVICE TABS ── */
+    .svc-tabs {
+      background: var(--cream); border-bottom: 0.5px solid var(--cream-deep);
+      padding: 0 48px; display: flex; gap: 0; overflow-x: auto;
+    }
+    .tab {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--text-mid); padding: 18px 28px; border-bottom: 2px solid transparent;
+      cursor: pointer; white-space: nowrap; transition: all 0.2s;
+      background: none; border-top: none; border-left: none; border-right: none;
+      font-family: 'Jost', sans-serif;
+    }
+    .tab:hover { color: var(--gold); }
+    .tab.active { color: var(--gold); border-bottom-color: var(--gold); }
+
+    /* ── SERVICE BLOCKS ── */
+    .svc-block { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; }
+    .svc-img {
+      background: var(--cream-deep); display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px; min-height: 480px; overflow: hidden;
+    }
+    .svc-img-dual { display: grid; grid-template-rows: 1fr 1fr; gap: 2px; width: 100%; height: 100%; min-height: 480px; }
+    .svc-img-dual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .svc-img i { font-size: 44px; color: var(--gold-light); }
+    .svc-img p { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--stone); }
+    .svc-content { padding: 64px 56px; display: flex; flex-direction: column; justify-content: center; }
+    .svc-eyebrow {
+      font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .svc-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--gold); }
+    .svc-title { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: var(--noir); line-height: 1.1; margin-bottom: 20px; }
+    .svc-title em { font-style: italic; }
+    .svc-desc { font-size: 14px; font-weight: 300; line-height: 1.9; color: var(--text-mid); margin-bottom: 28px; }
+    .treatments-label { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--stone); margin-bottom: 14px; }
+    .treatment-list { display: flex; flex-direction: column; gap: 0; margin-bottom: 32px; }
+    .treatment-item {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0; border-bottom: 0.5px solid var(--cream-deep);
+    }
+    .treatment-item:last-child { border-bottom: none; }
+    .t-name { font-size: 13px; font-weight: 400; color: var(--text-dark); }
+    .t-detail { font-size: 11px; color: var(--stone); letter-spacing: 0.04em; }
+    .svc-actions { display: flex; gap: 12px; align-items: center; }
+    .btn-dark {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 12px 28px; background: var(--noir); color: var(--white);
+      border: none; cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .btn-dark:hover { background: var(--gold); }
+    .svc-divider { height: 0.5px; background: var(--cream-deep); margin: 0 48px; }
+
+    /* flip even blocks */
+    .svc-block.flip .svc-img { order: -1; }
+
+    /* ── FAQ ── */
+    .faq-strip { background: var(--cream); padding: 80px 48px; }
+    .faq-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; }
+    .faq-left-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .faq-left-title { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 300; color: var(--noir); line-height: 1.2; }
+    .faq-items { display: flex; flex-direction: column; }
+    .faq-item { border-top: 0.5px solid var(--cream-deep); padding: 20px 0; }
+    .faq-item:last-child { border-bottom: 0.5px solid var(--cream-deep); }
+    .faq-q { font-size: 14px; font-weight: 400; color: var(--text-dark); margin-bottom: 10px; }
+    .faq-a { font-size: 13px; font-weight: 300; line-height: 1.8; color: var(--text-mid); }
+
+    /* ── CTA BAR ── */
+    .cta-bar { background: var(--noir); padding: 80px 48px; text-align: center; }
+    .cta-title { font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 300; color: var(--white); line-height: 1.12; margin-bottom: 12px; }
+    .cta-title em { font-style: italic; color: var(--gold); }
+    .cta-sub { font-size: 13px; font-weight: 300; color: rgba(255,255,255,0.45); margin-bottom: 36px; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; }
+    .btn-outline {
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 12px 28px; background: transparent; color: var(--white);
+      border: 0.5px solid rgba(255,255,255,0.3); cursor: pointer;
+      font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--white); }
+
+    /* ── FOOTER ── */
+    footer { background: #0a0a09; padding: 56px 48px 24px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; }
+    .footer-logo-main { font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 300; letter-spacing: 0.18em; color: var(--white); }
+    .footer-logo-main span { color: var(--gold); }
+    .footer-logo-sub { font-size: 9px; letter-spacing: 0.28em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-top: 3px; }
+    .footer-tagline { font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.35); margin-top: 12px; line-height: 1.8; }
+    .fcol h4 { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .fcol a { display: block; font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.45); text-decoration: none; margin-bottom: 8px; transition: color 0.2s; }
+    .fcol a:hover { color: var(--white); }
+    .footer-bottom { border-top: 0.5px solid rgba(255,255,255,0.08); margin-top: 40px; padding-top: 20px; grid-column: 1 / -1; display: flex; justify-content: space-between; }
+    .footer-bottom p { font-size: 10px; color: rgba(255,255,255,0.25); letter-spacing: 0.06em; }
+
+    /* ── BOOKING MODAL ── */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; background: rgba(15,15,14,0.86);
+      z-index: 1000; align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-box {
+      background: var(--white); width: 100%; max-width: 460px; max-height: 90vh;
+      overflow-y: auto; padding: 48px 44px; position: relative; border-top: 2px solid var(--gold);
+    }
+    .modal-close {
+      position: absolute; top: 18px; right: 18px; width: 32px; height: 32px;
+      background: none; border: none; cursor: pointer; font-size: 20px; font-weight: 300;
+      color: var(--stone); line-height: 1; font-family: 'Jost', sans-serif; transition: color 0.2s;
+    }
+    .modal-close:hover { color: var(--noir); }
+    .modal-eyebrow {
+      font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+      margin-bottom: 14px; display: flex; align-items: center; gap: 10px;
+    }
+    .modal-eyebrow::before { content: ''; display: block; width: 24px; height: 0.5px; background: var(--gold); }
+    .modal-title { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; color: var(--noir); line-height: 1.18; margin-bottom: 10px; }
+    .modal-sub { font-size: 12px; font-weight: 300; line-height: 1.75; color: var(--text-mid); margin-bottom: 32px; }
+    .form-group { margin-bottom: 22px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-label { display: block; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); margin-bottom: 8px; }
+    .form-input, .form-select {
+      width: 100%; font-family: 'Jost', sans-serif; font-size: 14px; font-weight: 300;
+      color: var(--text-dark); background: transparent; border: none; border-bottom: 0.5px solid var(--cream-deep);
+      padding: 8px 2px; outline: none; transition: border-color 0.2s; border-radius: 0; appearance: none;
+    }
+    .form-select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238a8680'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 4px center; }
+    .form-input:focus, .form-select:focus { border-bottom-color: var(--gold); }
+    .form-input::placeholder { color: var(--stone); }
+    .form-note { font-size: 10px; font-weight: 300; line-height: 1.7; color: var(--stone); margin: -6px 0 22px; }
+    .modal-submit {
+      width: 100%; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 16px 0; background: var(--gold); color: var(--noir); border: none;
+      cursor: pointer; font-family: 'Jost', sans-serif; transition: all 0.2s;
+    }
+    .modal-submit:hover { background: var(--gold-light); }
+    .modal-email-link { display: block; text-align: center; text-decoration: none; }
+
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 20px 24px; }
+      .nav-links { display: none; }
+      .page-hero { grid-template-columns: 1fr; padding: 56px 24px; }
+      .ph-title { font-size: 40px; }
+      .svc-block, .svc-block.flip { grid-template-columns: 1fr; }
+      .svc-block.flip .svc-img { order: 0; }
+      .svc-content { padding: 40px 24px; }
+      .faq-inner { grid-template-columns: 1fr; gap: 32px; }
+      .faq-strip, .cta-bar { padding: 56px 24px; }
+      footer { grid-template-columns: 1fr 1fr; padding: 40px 24px 20px; }
+      .modal-box { padding: 40px 26px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+    }
+
+
+    /* ===== CONTENT PAGES ===== */
+    .cta-copy { max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.85; }
+    .sec { padding: 80px 48px; }
+    .sec.cream { background: var(--cream); }
+    .sec-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .sec-h2 { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: var(--noir); line-height: 1.15; margin-bottom: 18px; max-width: 640px; }
+    .sec-h2 em { font-style: italic; }
+    .sec-p { font-size: 14px; font-weight: 300; line-height: 1.9; color: var(--text-mid); max-width: 720px; margin-bottom: 14px; }
+    .benefit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 40px; }
+    .benefit { background: var(--white); padding: 32px 28px; border-top: 2px solid transparent; transition: border-color 0.2s; }
+    .sec:not(.cream) .benefit { background: var(--cream); }
+    .benefit:hover { border-top-color: var(--gold); }
+    .benefit h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 300; color: var(--noir); margin-bottom: 8px; }
+    .benefit p { font-size: 12.5px; font-weight: 300; line-height: 1.75; color: var(--text-mid); }
+    .area-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin-top: 28px; max-width: 760px; }
+    .area-list li { list-style: none; font-size: 13.5px; color: var(--text-dark); padding: 13px 0; border-bottom: 0.5px solid var(--cream-deep); }
+    .area-list li span { display: block; font-size: 11.5px; font-weight: 300; color: var(--stone); margin-top: 3px; }
+    .proc-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 40px; }
+    .proc-step { background: var(--white); padding: 32px 26px; }
+    .proc-n { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .proc-step h3 { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 300; color: var(--noir); margin-bottom: 10px; }
+    .proc-step p { font-size: 12.5px; font-weight: 300; line-height: 1.75; color: var(--text-mid); }
+    .svc-img img.single { width: 100%; height: 640px; object-fit: cover; display: block; }
+    .svc-img-dual { height: 640px !important; min-height: 0 !important; grid-template-rows: 1fr 1fr; }
+    .svc-img-dual img { height: 100%; min-height: 0; overflow: hidden; }
+    .svc-link-row { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .text-link { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 0.5px solid var(--gold-light); padding-bottom: 2px; }
+    /* contact page */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; padding: 80px 48px; }
+    .ci-block { margin-bottom: 28px; }
+    .ci-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .ci-val { font-size: 15px; font-weight: 300; line-height: 1.7; color: var(--text-dark); }
+    .ci-val a { color: var(--text-dark); }
+    .contact-form-box { background: var(--white); border: 0.5px solid var(--cream-deep); border-top: 2px solid var(--gold); padding: 44px 40px; }
+    .contact-form-box h2 { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; margin-bottom: 8px; color: var(--noir); }
+    .contact-form-box .lead { font-size: 13px; font-weight: 300; color: var(--text-mid); margin-bottom: 30px; line-height: 1.7; }
+    .form-done { display: none; font-size: 14px; font-weight: 300; line-height: 1.8; color: var(--text-dark); background: var(--cream); padding: 22px 24px; border-left: 2px solid var(--gold); }
+    .btn-submit { width: 100%; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 16px 0; background: var(--noir); color: var(--white); border: none; cursor: pointer; font-family: 'Jost', sans-serif; }
+    .btn-submit:hover { background: var(--gold); }
+    /* legal pages */
+    .legal { max-width: 800px; margin: 0 auto; padding: 72px 48px 96px; }
+    .legal .updated { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); margin-bottom: 36px; font-style: italic; }
+    .legal h2 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 300; color: var(--noir); margin: 42px 0 12px; line-height: 1.2; }
+    .legal h3 { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 24px 0 10px; font-weight: 500; }
+    .legal p, .legal li { font-size: 14px; font-weight: 300; line-height: 1.85; color: var(--text-mid); }
+    .legal p { margin-bottom: 14px; }
+    .legal ul { margin: 0 0 16px 22px; }
+    .legal li { margin-bottom: 6px; }
+    .legal a { color: var(--gold); }
+    .legal strong { font-weight: 500; color: var(--text-dark); }
+    .legal .caps { text-transform: uppercase; font-size: 12.5px; letter-spacing: 0.02em; }
+    @media (max-width: 768px) {
+      .sec { padding: 56px 24px; }
+      .sec-h2 { font-size: 32px; }
+      .benefit-grid, .proc-steps, .area-list { grid-template-columns: 1fr; }
+      .contact-wrap { grid-template-columns: 1fr; gap: 40px; padding: 48px 24px; }
+      .contact-form-box { padding: 32px 22px; }
+      .legal { padding: 48px 24px 64px; }
+      .svc-img img.single, .svc-img-dual { height: 460px !important; }
+    }
+
+    /* ===== SHARED: LOGO, NAV DROPDOWN, MOBILE MENU, FORMS, FOOTER ===== */
+    .nav-logo-img { height: 72px; width: auto; display: block; }
+    .nav-links > li { position: relative; }
+    .dd-toggle { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); background: none; border: none; cursor: pointer; padding: 0; transition: color 0.2s; }
+    .dd-toggle:hover, .dd-toggle.active { color: var(--gold); }
+    .dd-caret { font-size: 9px; margin-left: 3px; }
+    .dropdown { display: none; position: absolute; top: calc(100% + 14px); left: -18px; min-width: 270px; list-style: none; background: var(--white); border: 0.5px solid var(--cream-deep); border-top: 2px solid var(--gold); padding: 8px 0; box-shadow: 0 10px 28px rgba(15,15,14,0.08); z-index: 200; }
+    .dropdown::before { content: ''; position: absolute; top: -16px; left: 0; right: 0; height: 16px; }
+    .dropdown a { display: block; padding: 11px 20px; font-size: 11px; }
+    .dropdown a:hover { background: var(--cream); }
+    @media (min-width: 769px) { .has-dropdown:hover .dropdown, .has-dropdown.dd-open .dropdown { display: block; } }
+    .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; flex-direction: column; gap: 5px; }
+    .nav-toggle span { display: block; width: 24px; height: 1.5px; background: var(--noir); transition: transform 0.2s, opacity 0.2s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-textarea { resize: vertical; min-height: 70px; border: 0.5px solid var(--cream-deep) !important; padding: 10px !important; }
+    .req, .opt { text-transform: none; letter-spacing: 0.02em; color: var(--stone); font-weight: 300; }
+    .opt { color: var(--gold); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
+    .form-check { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 18px; }
+    .form-check input { margin-top: 3px; width: 15px; height: 15px; flex-shrink: 0; accent-color: var(--gold); }
+    .form-check label { font-size: 12px; font-weight: 300; line-height: 1.65; color: var(--text-mid); }
+    .sms-check label { font-size: 11px; }
+    .form-links { font-size: 11px; color: var(--text-mid); margin: -6px 0 22px 25px; }
+    .form-links a { color: var(--text-dark); }
+
+    footer { grid-template-columns: 1.4fr 1.2fr 1fr 1fr !important; }
+    .footer-logo-img { height: 86px; width: auto; display: block; }
+    .f-info { font-size: 12px; font-weight: 300; line-height: 1.75; color: rgba(255,255,255,0.55); margin-bottom: 12px; }
+    .f-info a { display: inline !important; margin: 0 !important; }
+    .footer-disclaimer { grid-column: 1 / -1; font-size: 10.5px; font-weight: 300; line-height: 1.75; color: rgba(255,255,255,0.38); margin-top: 32px; max-width: 900px; }
+    .footer-disclaimer strong { color: rgba(255,255,255,0.6); font-weight: 500; }
+    .footer-bottom a { color: rgba(255,255,255,0.4); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--white); }
+
+    /* service-page medical disclaimer */
+    .med-disclaimer { background: var(--cream); border-left: 2px solid var(--gold); padding: 22px 26px; margin: 0 48px 64px; font-size: 12px; font-weight: 300; line-height: 1.85; color: var(--text-mid); }
+    .med-disclaimer strong { color: var(--text-dark); font-weight: 500; }
+
+    @media (max-width: 768px) {
+      .nav-logo-img { height: 46px; }
+      .nav-toggle { display: flex; order: 3; }
+      .nav-cta { order: 2; margin-left: auto; margin-right: 8px; padding: 10px 12px !important; font-size: 9.5px !important; }
+      nav.menu-open .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); border-bottom: 0.5px solid var(--cream-deep); padding: 8px 24px 16px; max-height: 80vh; overflow-y: auto; }
+      nav.menu-open .nav-links li a, nav.menu-open .dd-toggle { display: block; width: 100%; text-align: left; padding: 14px 0; border-bottom: 0.5px solid var(--cream-deep); font-size: 12px; }
+      .dropdown { position: static; display: block; border: none; box-shadow: none; padding: 0 0 0 14px; min-width: 0; }
+      .dropdown a { padding: 12px 0 !important; font-size: 11px !important; }
+      .dd-caret { display: none; }
+      footer { grid-template-columns: 1fr 1fr !important; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .med-disclaimer { margin: 0 24px 48px; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["MedicalBusiness", "HealthAndBeautyBusiness"], "name": "Altevé Aesthetics", "legalName": "Alteve Aesthetics LLC", "url": "https://alteveaesthetics.com", "logo": "https://alteveaesthetics.com/images/logo.png", "image": "https://alteveaesthetics.com/images/logo.png", "email": "alteveaesthetics@gmail.com", "telephone": "+17735922558", "address": {"@type": "PostalAddress", "streetAddress": "5530 SW Loop 820", "addressLocality": "Fort Worth", "addressRegion": "TX", "postalCode": "76109", "addressCountry": "US"}, "areaServed": "Fort Worth, TX", "sameAs": ["https://www.instagram.com/alteveaesthetics/", "https://www.facebook.com/alteveaesthetics/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Neurotoxin injections (Botox, Dysport, Xeomin)", "url": "https://alteveaesthetics.com/neurotoxins"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dermal fillers and lip fillers", "url": "https://alteveaesthetics.com/dermal-fillers"}}]}</script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo" aria-label="Altevé Aesthetics home">
+      <img src="images/logo.png" alt="Altevé Aesthetics logo, medical spa in Fort Worth, TX" class="nav-logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-dropdown">
+        <button class="dd-toggle" aria-expanded="false" onclick="toggleDropdown(this)">Services <span class="dd-caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="neurotoxins.html">Neurotoxins (Botox, Dysport, Xeomin)</a></li>
+          <li><a href="dermal-fillers.html">Dermal &amp; Lip Fillers</a></li>
+          <li><a href="services.html">All Services</a></li>
+        </ul>
+      </li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="before-after.html">Results</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="openBookingModal()">Book A Consultation</button>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div>
+      <p class="ph-eyebrow">Thank you</p>
+      <h1 class="ph-title">We've received<br><em>your request.</em></h1>
+    </div>
+    <div>
+      <p class="ph-body">Thank you for reaching out to Altevé Aesthetics. We'll be in touch within one business day. A confirmation copy has been sent to the email address you provided. If you need us sooner, call <a href="tel:+17735922558" style="color:var(--gold)">(773) 592-2558</a>.</p>
+      <button class="btn-gold" onclick="window.location.href='index.html'">Back to home</button>
+    </div>
+  </section>
+  <div style="height:80px"></div>
+
+  <footer>
+    <div class="fcol">
+      <img src="images/logo-light.png" alt="Altevé Aesthetics logo" class="footer-logo-img">
+      <p class="footer-tagline">Nurse-led medical aesthetics<br>in Fort Worth, Texas</p>
+    </div>
+    <div class="fcol">
+      <h4>Visit</h4>
+      <p class="f-info">5530 SW Loop 820<br>Fort Worth, TX 76109</p>
+      <p class="f-info">By appointment only</p>
+      <p class="f-info"><a href="tel:+17735922558">(773) 592-2558</a><br><a href="mailto:alteveaesthetics@gmail.com">alteveaesthetics@gmail.com</a></p>
+    </div>
+    <div class="fcol">
+      <h4>Services</h4>
+      <a href="neurotoxins.html">Neurotoxins</a>
+      <a href="dermal-fillers.html">Dermal &amp; Lip Fillers</a>
+      <a href="services.html">All Services</a>
+      <a href="before-after.html">Before &amp; After</a>
+    </div>
+    <div class="fcol">
+      <h4>Studio</h4>
+      <a href="about.html">About Karla</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="openBookingModal(); return false;">Book A Consultation</a>
+      <a href="https://www.instagram.com/alteveaesthetics/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/alteveaesthetics/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="footer-disclaimer"><strong>Disclaimer:</strong> The information provided on this website is for general informational purposes only and is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions regarding a medical condition or treatment. Individual results vary. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners.</p>
+    <div class="footer-bottom">
+      <p>© 2026 Alteve Aesthetics LLC · Fort Worth, TX · All rights reserved</p>
+      <p><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-of-service">Terms of Service</a></p>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="bookingModal" onclick="if(event.target===this) closeBookingModal()">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" onclick="closeBookingModal()" aria-label="Close">&times;</button>
+      <p class="modal-eyebrow">Book a consultation</p>
+      <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
+      <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your consultation.</p>
+      <form id="bookingForm" action="https://formsubmit.co/alteveaesthetics@gmail.com" method="POST" onsubmit="return prepSiteForm(this, 'bf')">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="bf-first">First name <span class="req">(required)</span></label>
+            <input class="form-input" type="text" id="bf-first" name="First Name" autocomplete="given-name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="bf-last">Last name <span class="req">(required)</span></label>
+            <input class="form-input" type="text" id="bf-last" name="Last Name" autocomplete="family-name" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-email">Email <span class="req">(required)</span></label>
+          <input class="form-input" type="email" id="bf-email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="bf-news">
+          <label for="bf-news">Sign up for news and updates</label>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-phone">Phone <span class="opt">Not required</span></label>
+          <input class="form-input" type="tel" id="bf-phone" name="Phone" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-treatment">Desired treatment <span class="req">(required)</span></label>
+          <select class="form-select" id="bf-treatment" name="Desired Treatment" required>
+            <option value="" disabled selected>Select one</option>
+            <option>Neurotoxins (Botox, Dysport, Xeomin)</option>
+            <option>Dermal Fillers</option>
+            <option>Lip Fillers</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-message">Message <span class="req">(optional)</span></label>
+          <textarea class="form-input form-textarea" id="bf-message" name="Message" rows="3" ></textarea>
+        </div>
+        <div class="form-check sms-check">
+          <input type="checkbox" id="bf-sms">
+          <label for="bf-sms">By checking this box, You agree to receive advertising and marketing communications, including promotional announcements and exclusive deals from Alteve Aesthetics LLC. Consent is not a condition of purchase. Message frequency may vary. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.</label>
+        </div>
+        <p class="form-links">View <a href="/terms-of-service" style="text-decoration: underline;">Terms of Service</a> and <a href="/privacy-policy" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        <input type="hidden" name="_subject" value="New Consultation Request">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://alteveaesthetics.com/thank-you.html">
+        <input type="hidden" name="_autoresponse" value="Thank you for contacting Altevé Aesthetics. We have received your request and will reach out within one business day. If you need us sooner, call (773) 592-2558. Please do not reply with medical information. A copy of your submission is below.">
+        <input type="hidden" name="_honey" value="" style="display:none">
+        <input type="hidden" name="Form" value="Book A Consultation">
+        <input type="hidden" name="News &amp; Updates Opt-In" value="No">
+        <input type="hidden" name="SMS Marketing Consent" value="No">
+        <input type="hidden" name="Consent Timestamp (UTC)" value="">
+        <input type="hidden" name="Consent Page" value="">
+        <button type="submit" class="modal-submit" data-label="Request Consultation">Request Consultation</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    var SITE_EMAIL = 'alteveaesthetics@gmail.com';
+    function toggleNav(btn) {
+      var nav = btn.closest('nav');
+      var open = nav.classList.toggle('menu-open');
+      btn.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    function toggleDropdown(btn) {
+      var li = btn.parentElement;
+      var open = li.classList.toggle('dd-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    document.addEventListener('click', function (e) {
+      document.querySelectorAll('.has-dropdown.dd-open').forEach(function (li) {
+        if (!li.contains(e.target)) { li.classList.remove('dd-open'); li.querySelector('.dd-toggle').setAttribute('aria-expanded', 'false'); }
+      });
+    });
+    function openBookingModal(presetTreatment) {
+      var m = document.getElementById('bookingModal');
+      m.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      var form = document.getElementById('bookingForm');
+      form.reset();
+      form.style.display = 'block';
+      var b = form.querySelector('.modal-submit'); b.disabled = false; b.textContent = 'Request Consultation';
+      document.getElementById('modalTitle').textContent = "Let's plan your visit.";
+      document.getElementById('modalSub').textContent = 'Share a few details and we will follow up to schedule your consultation.';
+      if (presetTreatment) document.getElementById('bf-treatment').value = presetTreatment;
+    }
+    function closeBookingModal() {
+      document.getElementById('bookingModal').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeBookingModal(); });
+    function prepSiteForm(form, p) {
+      var yes = function (id) { var el = document.getElementById(id); return el && el.checked ? 'Yes' : 'No'; };
+      var set = function (name, v) { var el = form.querySelector('input[name="' + name + '"]'); if (el) el.value = v; };
+      set('News & Updates Opt-In', yes(p + '-news'));
+      set('SMS Marketing Consent', yes(p + '-sms'));
+      set('Consent Timestamp (UTC)', new Date().toISOString());
+      set('Consent Page', window.location.href);
+      if (/^https?:/.test(window.location.origin)) set('_next', window.location.origin + '/thank-you.html');
+      var tr = document.getElementById(p + '-treatment');
+      var first = document.getElementById(p + '-first'), last = document.getElementById(p + '-last');
+      var who = (first ? first.value : '') + ' ' + (last ? last.value : '');
+      set('_subject', p === 'bf' ? 'New Consultation Request — ' + (tr ? tr.value : '') : 'New Website Message — ' + who);
+      var btn = form.querySelector('button[type=submit]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+      return true;
+    }
+    window.addEventListener('pageshow', function () {
+      document.querySelectorAll('form button[type=submit]').forEach(function (b) { b.disabled = false; b.textContent = b.getAttribute('data-label') || b.textContent.replace('Sending…', 'Submit'); });
+    });
+  </script>
+
+</body>
+</html>
