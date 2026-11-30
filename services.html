@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services | Altevé Aesthetics · Fort Worth, TX</title>
-  <meta name="description" content="Explore Altevé Aesthetics services: Botox, dermal fillers, medical skincare, and skin rejuvenation near Downtown Fort Worth, TX. Complimentary consultations available." />
+  <title>Altevé Aesthetics | Med Spa in Fort Worth, TX | Botox, Dysport, Xeomin &amp; Fillers</title>
+  <meta name="description" content="Explore neurotoxin (Botox, Dysport, Xeomin) and dermal and lip filler treatments at Altevé Aesthetics, a nurse-led medical spa in Fort Worth, TX." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -205,16 +207,6 @@
     .modal-email-link { display: block; text-align: center; text-decoration: none; }
 
 
-    /* SMS CONSENT + LEGAL */
-    .form-check { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 14px; }
-    .form-check input { margin-top: 3px; width: 15px; height: 15px; flex-shrink: 0; accent-color: var(--gold); }
-    .form-check label { font-size: 10.5px; font-weight: 300; line-height: 1.65; color: var(--text-mid); }
-    .form-check a, .form-note a { color: var(--gold); }
-    .sms-group { border-top: 0.5px solid var(--cream-deep); padding-top: 18px; margin-bottom: 8px; }
-    .footer-disclaimer { grid-column: 1 / -1; font-size: 10px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.3); margin-top: 32px; max-width: 860px; }
-    .footer-bottom a { color: rgba(255,255,255,0.35); text-decoration: none; }
-    .footer-bottom a:hover { color: var(--white); }
-
     /* ── RESPONSIVE ── */
     @media (max-width: 768px) {
       nav { padding: 20px 24px; }
@@ -230,239 +222,279 @@
       .modal-box { padding: 40px 26px; }
       .form-row { grid-template-columns: 1fr; gap: 0; }
     }
+
+
+    /* ===== CONTENT PAGES ===== */
+    .cta-copy { max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.85; }
+    .sec { padding: 80px 48px; }
+    .sec.cream { background: var(--cream); }
+    .sec-label { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .sec-h2 { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: var(--noir); line-height: 1.15; margin-bottom: 18px; max-width: 640px; }
+    .sec-h2 em { font-style: italic; }
+    .sec-p { font-size: 14px; font-weight: 300; line-height: 1.9; color: var(--text-mid); max-width: 720px; margin-bottom: 14px; }
+    .benefit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 40px; }
+    .benefit { background: var(--white); padding: 32px 28px; border-top: 2px solid transparent; transition: border-color 0.2s; }
+    .sec:not(.cream) .benefit { background: var(--cream); }
+    .benefit:hover { border-top-color: var(--gold); }
+    .benefit h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 300; color: var(--noir); margin-bottom: 8px; }
+    .benefit p { font-size: 12.5px; font-weight: 300; line-height: 1.75; color: var(--text-mid); }
+    .area-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin-top: 28px; max-width: 760px; }
+    .area-list li { list-style: none; font-size: 13.5px; color: var(--text-dark); padding: 13px 0; border-bottom: 0.5px solid var(--cream-deep); }
+    .area-list li span { display: block; font-size: 11.5px; font-weight: 300; color: var(--stone); margin-top: 3px; }
+    .proc-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 40px; }
+    .proc-step { background: var(--white); padding: 32px 26px; }
+    .proc-n { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .proc-step h3 { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 300; color: var(--noir); margin-bottom: 10px; }
+    .proc-step p { font-size: 12.5px; font-weight: 300; line-height: 1.75; color: var(--text-mid); }
+    .svc-img img.single { width: 100%; height: 640px; object-fit: cover; display: block; }
+    .svc-img-dual { height: 640px !important; min-height: 0 !important; grid-template-rows: 1fr 1fr; }
+    .svc-img-dual img { height: 100%; min-height: 0; overflow: hidden; }
+    .svc-link-row { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .text-link { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 0.5px solid var(--gold-light); padding-bottom: 2px; }
+    /* contact page */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; padding: 80px 48px; }
+    .ci-block { margin-bottom: 28px; }
+    .ci-label { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .ci-val { font-size: 15px; font-weight: 300; line-height: 1.7; color: var(--text-dark); }
+    .ci-val a { color: var(--text-dark); }
+    .contact-form-box { background: var(--white); border: 0.5px solid var(--cream-deep); border-top: 2px solid var(--gold); padding: 44px 40px; }
+    .contact-form-box h2 { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 300; margin-bottom: 8px; color: var(--noir); }
+    .contact-form-box .lead { font-size: 13px; font-weight: 300; color: var(--text-mid); margin-bottom: 30px; line-height: 1.7; }
+    .form-done { display: none; font-size: 14px; font-weight: 300; line-height: 1.8; color: var(--text-dark); background: var(--cream); padding: 22px 24px; border-left: 2px solid var(--gold); }
+    .btn-submit { width: 100%; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; padding: 16px 0; background: var(--noir); color: var(--white); border: none; cursor: pointer; font-family: 'Jost', sans-serif; }
+    .btn-submit:hover { background: var(--gold); }
+    /* legal pages */
+    .legal { max-width: 800px; margin: 0 auto; padding: 72px 48px 96px; }
+    .legal .updated { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--stone); margin-bottom: 36px; font-style: italic; }
+    .legal h2 { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 300; color: var(--noir); margin: 42px 0 12px; line-height: 1.2; }
+    .legal h3 { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 24px 0 10px; font-weight: 500; }
+    .legal p, .legal li { font-size: 14px; font-weight: 300; line-height: 1.85; color: var(--text-mid); }
+    .legal p { margin-bottom: 14px; }
+    .legal ul { margin: 0 0 16px 22px; }
+    .legal li { margin-bottom: 6px; }
+    .legal a { color: var(--gold); }
+    .legal strong { font-weight: 500; color: var(--text-dark); }
+    .legal .caps { text-transform: uppercase; font-size: 12.5px; letter-spacing: 0.02em; }
+    @media (max-width: 768px) {
+      .sec { padding: 56px 24px; }
+      .sec-h2 { font-size: 32px; }
+      .benefit-grid, .proc-steps, .area-list { grid-template-columns: 1fr; }
+      .contact-wrap { grid-template-columns: 1fr; gap: 40px; padding: 48px 24px; }
+      .contact-form-box { padding: 32px 22px; }
+      .legal { padding: 48px 24px 64px; }
+      .svc-img img.single, .svc-img-dual { height: 460px !important; }
+    }
+
+    /* ===== SHARED: LOGO, NAV DROPDOWN, MOBILE MENU, FORMS, FOOTER ===== */
+    .nav-logo-img { height: 72px; width: auto; display: block; }
+    .nav-links > li { position: relative; }
+    .dd-toggle { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-mid); background: none; border: none; cursor: pointer; padding: 0; transition: color 0.2s; }
+    .dd-toggle:hover, .dd-toggle.active { color: var(--gold); }
+    .dd-caret { font-size: 9px; margin-left: 3px; }
+    .dropdown { display: none; position: absolute; top: calc(100% + 14px); left: -18px; min-width: 270px; list-style: none; background: var(--white); border: 0.5px solid var(--cream-deep); border-top: 2px solid var(--gold); padding: 8px 0; box-shadow: 0 10px 28px rgba(15,15,14,0.08); z-index: 200; }
+    .dropdown::before { content: ''; position: absolute; top: -16px; left: 0; right: 0; height: 16px; }
+    .dropdown a { display: block; padding: 11px 20px; font-size: 11px; }
+    .dropdown a:hover { background: var(--cream); }
+    @media (min-width: 769px) { .has-dropdown:hover .dropdown, .has-dropdown.dd-open .dropdown { display: block; } }
+    .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; flex-direction: column; gap: 5px; }
+    .nav-toggle span { display: block; width: 24px; height: 1.5px; background: var(--noir); transition: transform 0.2s, opacity 0.2s; }
+    .nav-toggle.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-toggle.open span:nth-child(2) { opacity: 0; }
+    .nav-toggle.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .form-textarea { resize: vertical; min-height: 70px; border: 0.5px solid var(--cream-deep) !important; padding: 10px !important; }
+    .req, .opt { text-transform: none; letter-spacing: 0.02em; color: var(--stone); font-weight: 300; }
+    .opt { color: var(--gold); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
+    .form-check { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 18px; }
+    .form-check input { margin-top: 3px; width: 15px; height: 15px; flex-shrink: 0; accent-color: var(--gold); }
+    .form-check label { font-size: 12px; font-weight: 300; line-height: 1.65; color: var(--text-mid); }
+    .sms-check label { font-size: 11px; }
+    .form-links { font-size: 11px; color: var(--text-mid); margin: -6px 0 22px 25px; }
+    .form-links a { color: var(--text-dark); }
+
+    footer { grid-template-columns: 1.4fr 1.2fr 1fr 1fr !important; }
+    .footer-logo-img { height: 86px; width: auto; display: block; }
+    .f-info { font-size: 12px; font-weight: 300; line-height: 1.75; color: rgba(255,255,255,0.55); margin-bottom: 12px; }
+    .f-info a { display: inline !important; margin: 0 !important; }
+    .footer-disclaimer { grid-column: 1 / -1; font-size: 10.5px; font-weight: 300; line-height: 1.75; color: rgba(255,255,255,0.38); margin-top: 32px; max-width: 900px; }
+    .footer-disclaimer strong { color: rgba(255,255,255,0.6); font-weight: 500; }
+    .footer-bottom a { color: rgba(255,255,255,0.4); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--white); }
+
+    /* service-page medical disclaimer */
+    .med-disclaimer { background: var(--cream); border-left: 2px solid var(--gold); padding: 22px 26px; margin: 0 48px 64px; font-size: 12px; font-weight: 300; line-height: 1.85; color: var(--text-mid); }
+    .med-disclaimer strong { color: var(--text-dark); font-weight: 500; }
+
+    @media (max-width: 768px) {
+      .nav-logo-img { height: 46px; }
+      .nav-toggle { display: flex; order: 3; }
+      .nav-cta { order: 2; margin-left: auto; margin-right: 8px; padding: 10px 12px !important; font-size: 9.5px !important; }
+      nav.menu-open .nav-links { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; background: var(--white); border-bottom: 0.5px solid var(--cream-deep); padding: 8px 24px 16px; max-height: 80vh; overflow-y: auto; }
+      nav.menu-open .nav-links li a, nav.menu-open .dd-toggle { display: block; width: 100%; text-align: left; padding: 14px 0; border-bottom: 0.5px solid var(--cream-deep); font-size: 12px; }
+      .dropdown { position: static; display: block; border: none; box-shadow: none; padding: 0 0 0 14px; min-width: 0; }
+      .dropdown a { padding: 12px 0 !important; font-size: 11px !important; }
+      .dd-caret { display: none; }
+      footer { grid-template-columns: 1fr 1fr !important; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .med-disclaimer { margin: 0 24px 48px; }
+    }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["MedicalBusiness", "HealthAndBeautyBusiness"], "name": "Altevé Aesthetics", "legalName": "Alteve Aesthetics LLC", "url": "https://alteveaesthetics.com", "logo": "https://alteveaesthetics.com/images/logo.png", "image": "https://alteveaesthetics.com/images/logo.png", "email": "alteveaesthetics@gmail.com", "telephone": "+17735922558", "address": {"@type": "PostalAddress", "streetAddress": "5530 SW Loop 820", "addressLocality": "Fort Worth", "addressRegion": "TX", "postalCode": "76109", "addressCountry": "US"}, "areaServed": "Fort Worth, TX", "sameAs": ["https://www.instagram.com/alteveaesthetics/", "https://www.facebook.com/alteveaesthetics/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Neurotoxin injections (Botox, Dysport, Xeomin)", "url": "https://alteveaesthetics.com/neurotoxins"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dermal fillers and lip fillers", "url": "https://alteveaesthetics.com/dermal-fillers"}}]}</script>
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
-    <a href="index.html" class="nav-logo">
-      <div class="logo-main"><span>Á</span>LTEVÉ</div>
-      <div class="logo-sub">Aesthetics · Fort Worth</div>
+    <a href="index.html" class="nav-logo" aria-label="Altevé Aesthetics home">
+      <img src="images/logo.png" alt="Altevé Aesthetics logo, medical spa in Fort Worth, TX" class="nav-logo-img">
     </a>
     <ul class="nav-links">
       <li><a href="index.html">Home</a></li>
-      <li><a href="services.html" class="active">Services</a></li>
+      <li class="has-dropdown">
+        <button class="dd-toggle active" aria-expanded="false" onclick="toggleDropdown(this)">Services <span class="dd-caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="neurotoxins.html">Neurotoxins (Botox, Dysport, Xeomin)</a></li>
+          <li><a href="dermal-fillers.html">Dermal &amp; Lip Fillers</a></li>
+          <li><a href="services.html" class="active">All Services</a></li>
+        </ul>
+      </li>
       <li><a href="about.html">About</a></li>
       <li><a href="before-after.html">Results</a></li>
-      <li><a href="#" onclick="openContactModal(); return false;">Contact</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
-    <button class="nav-cta" onclick="openBookingModal()">Book a consult</button>
+    <button class="nav-cta" onclick="openBookingModal()">Book A Consultation</button>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)"><span></span><span></span><span></span></button>
   </nav>
 
-  <!-- PAGE HERO -->
   <section class="page-hero">
     <div>
       <p class="ph-eyebrow">Our treatments</p>
-      <h1 class="ph-title">Every service,<br>every client,<br><em>elevated.</em></h1>
+      <h1 class="ph-title">Medical aesthetic<br>services in<br><em>Fort Worth.</em></h1>
     </div>
     <div>
-      <p class="ph-body">At Altevé, no two treatment plans are the same. Each service is built around your unique anatomy, goals, and lifestyle — delivered in a private, unhurried setting minutes from Downtown Fort Worth.</p>
-      <button class="btn-gold" onclick="openBookingModal()">Book a free consultation</button>
+      <p class="ph-body">At Altevé, no two treatment plans are the same. Each service is built around your anatomy, goals, and lifestyle, in a private, unhurried setting in Fort Worth.</p>
+      <button class="btn-gold" onclick="openBookingModal()">Book A Consultation</button>
     </div>
   </section>
 
-  <!-- TABS -->
-  <div class="svc-tabs">
-    <button class="tab active" onclick="setActive(this)">All services</button>
-    <button class="tab" onclick="setActive(this)">Neurotoxins</button>
-    <button class="tab" onclick="setActive(this)">Dermal Fillers</button>
-    <button class="tab" onclick="setActive(this)">Medical Skincare</button>
-    <button class="tab" onclick="setActive(this)">Skin Rejuvenation</button>
-  </div>
-
-  <!-- SERVICE BLOCKS -->
-
-  <!-- BOTOX -->
   <div class="svc-block">
     <div class="svc-content">
       <p class="svc-eyebrow">Treatment 01</p>
-      <h2 class="svc-title"><em>Neurotoxins</em></h2>
-      <p class="svc-desc">Precision neurotoxin treatments that smooth, refresh, and restore — without erasing the expressiveness that makes you, you. Every treatment blends clinical expertise with an artist's eye for natural, long-lasting results.</p>
+      <h2 class="svc-title"><em>Neurotoxins</em><br>Botox, Dysport, Xeomin</h2>
+      <p class="svc-desc">FDA-approved injectables that soften forehead lines, frown lines, and crow's feet while keeping your natural expression. Results appear in days and typically last 3–4 months.</p>
       <p class="treatments-label">What we treat</p>
       <div class="treatment-list">
         <div class="treatment-item"><span class="t-name">Forehead lines</span></div>
+        <div class="treatment-item"><span class="t-name">Frown lines ("11s")</span></div>
         <div class="treatment-item"><span class="t-name">Crow's feet</span></div>
-        <div class="treatment-item"><span class="t-name">Brow lift</span></div>
-        <div class="treatment-item"><span class="t-name">Bunny lines</span></div>
-        <div class="treatment-item"><span class="t-name">Lip flip</span></div>
-        <div class="treatment-item"><span class="t-name">Masseter (jaw slimming)</span></div>
-        <div class="treatment-item"><span class="t-name">Neck bands (Nefertiti lift)</span></div>
+        <div class="treatment-item"><span class="t-name">Brow lift, bunny lines &amp; lip flip</span></div>
       </div>
-      <p class="treatments-label">What to expect</p>
-      <p class="svc-desc">Natural results that smooth and refresh — without erasing who you are. Our approach is rooted in rejuvenation, not transformation: subtle, artful changes that restore a refreshed, well-rested look, with minimal downtime so you can return to your day right away.</p>
-      <div class="svc-actions">
-        <button class="btn-dark" onclick="openBookingModal('Neurotoxins')">Book neurotoxin consult</button>
+      <div class="svc-link-row">
+        <button class="btn-dark" onclick="openBookingModal('Neurotoxins (Botox, Dysport, Xeomin)')">Book a Neurotoxin Consultation</button>
+        <a class="text-link" href="neurotoxins.html">Learn more →</a>
       </div>
     </div>
     <div class="svc-img">
-      <div class="svc-img-dual">
-        <img src="images/treatment-action-1.jpg" alt="Neurotoxin treatment being administered at Altevé Aesthetics">
-        <img src="images/treatment-action-2.jpg" alt="Precision neurotoxin injection at Altevé Aesthetics">
-      </div>
+      <img class="single" src="images/treatment-action-1.jpg" alt="Botox and neurotoxin injection at Altevé Aesthetics medical spa in Fort Worth, TX">
     </div>
   </div>
 
   <div class="svc-divider"></div>
 
-  <!-- FILLERS -->
   <div class="svc-block flip">
     <div class="svc-content">
       <p class="svc-eyebrow">Treatment 02</p>
-      <h2 class="svc-title">Dermal<br><em>Fillers</em></h2>
-      <p class="svc-desc">Restore volume, define contours, and sculpt with surgical-level precision — no scalpel required. Our filler treatments are tailored to your facial anatomy, ensuring results that are balanced, refined, and completely natural-looking.</p>
+      <h2 class="svc-title">Dermal &amp;<br><em>Lip Fillers</em></h2>
+      <p class="svc-desc">Hyaluronic acid fillers that restore volume, define contours, and enhance the lips with balanced, natural-looking results. Results are immediate and typically last 6–18 months.</p>
       <p class="treatments-label">What we treat</p>
       <div class="treatment-list">
-        <div class="treatment-item"><span class="t-name">Lip augmentation</span></div>
-        <div class="treatment-item"><span class="t-name">Cheek & midface volume</span></div>
-        <div class="treatment-item"><span class="t-name">Jawline definition</span></div>
-        <div class="treatment-item"><span class="t-name">Under-eye (tear trough)</span></div>
-        <div class="treatment-item"><span class="t-name">Nasolabial folds</span></div>
-        <div class="treatment-item"><span class="t-name">Temple volume restoration</span></div>
-        <div class="treatment-item"><span class="t-name">Full face liquid lift</span></div>
+        <div class="treatment-item"><span class="t-name">Lip filler</span></div>
+        <div class="treatment-item"><span class="t-name">Cheeks &amp; midface volume</span></div>
+        <div class="treatment-item"><span class="t-name">Jawline &amp; chin definition</span></div>
+        <div class="treatment-item"><span class="t-name">Nasolabial folds &amp; temples</span></div>
       </div>
-      <p class="treatments-label">What to expect</p>
-      <p class="svc-desc">Expect natural volume and contour — never an overfilled look. Most results settle within two weeks and last 9–18 months depending on the product and area treated, with minimal downtime so you can return to your day right away.</p>
-      <div class="svc-actions">
-        <button class="btn-dark" onclick="openBookingModal('Dermal Fillers')">Book filler consult</button>
+      <div class="svc-link-row">
+        <button class="btn-dark" onclick="openBookingModal('Dermal Fillers')">Book a Filler Consultation</button>
+        <a class="text-link" href="dermal-fillers.html">Learn more →</a>
       </div>
     </div>
     <div class="svc-img">
-      <i class="ti ti-droplet"></i>
-      <p>Filler treatment photo</p>
+      <img class="single" src="images/filler-lips-after.jpg" alt="Natural lip filler result at Altevé Aesthetics in Fort Worth, TX">
     </div>
   </div>
 
-  <div class="svc-divider"></div>
-
-  <!-- SKINCARE -->
-  <div class="svc-block">
-    <div class="svc-content">
-      <p class="svc-eyebrow">Treatment 03</p>
-      <h2 class="svc-title">Medical<br><em>Skincare</em></h2>
-      <p class="svc-desc">Clinically curated skincare protocols using clinical-grade products and advanced techniques to transform your skin's texture, tone, and clarity from the inside out. Every plan is built around your unique skin biology — never off-the-shelf.</p>
-      <p class="treatments-label">What we offer</p>
-      <div class="treatment-list">
-        <div class="treatment-item"><span class="t-name">Medical-grade facials</span></div>
-        <div class="treatment-item"><span class="t-name">HydraFacial</span></div>
-        <div class="treatment-item"><span class="t-name">Chemical peels</span></div>
-        <div class="treatment-item"><span class="t-name">Dermaplaning</span></div>
-        <div class="treatment-item"><span class="t-name">Microneedling</span></div>
-        <div class="treatment-item"><span class="t-name">Personalized skincare plans</span></div>
-      </div>
-      <p class="treatments-label">What to expect</p>
-      <p class="svc-desc">Expect a plan built around your skin's actual needs — not a generic facial. Most treatments involve little to no downtime, with visible improvements in texture, tone, and clarity building over a series of sessions.</p>
-      <div class="svc-actions">
-        <button class="btn-dark" onclick="openBookingModal('Medical Skincare')">Book skincare consult</button>
-      </div>
-    </div>
-    <div class="svc-img">
-      <i class="ti ti-heart"></i>
-      <p>Skincare treatment photo</p>
-    </div>
-  </div>
-
-  <div class="svc-divider"></div>
-
-  <!-- REJUVENATION -->
-  <div class="svc-block flip">
-    <div class="svc-content">
-      <p class="svc-eyebrow">Treatment 04</p>
-      <h2 class="svc-title">Skin<br><em>Rejuvenation</em></h2>
-      <p class="svc-desc">Advanced modalities that reveal the luminous, youthful skin beneath the surface. From laser resurfacing to light-based therapies, our rejuvenation treatments deliver visible transformation — with zero-downtime options available for busy schedules.</p>
-      <p class="treatments-label">What we offer</p>
-      <div class="treatment-list">
-        <div class="treatment-item"><span class="t-name">Laser skin resurfacing</span></div>
-        <div class="treatment-item"><span class="t-name">IPL photofacial</span></div>
-        <div class="treatment-item"><span class="t-name">RF microneedling (Morpheus8)</span></div>
-        <div class="treatment-item"><span class="t-name">Skin tightening</span></div>
-        <div class="treatment-item"><span class="t-name">PRP facial (Vampire facial)</span></div>
-        <div class="treatment-item"><span class="t-name">Full rejuvenation package</span></div>
-      </div>
-      <p class="treatments-label">What to expect</p>
-      <p class="svc-desc">Expect visible improvements in tone, texture, and radiance over a series of treatments. Some modalities involve mild redness for 24–48 hours, while our zero-downtime options let you return to your day immediately.</p>
-      <div class="svc-actions">
-        <button class="btn-dark" onclick="openBookingModal('Skin Rejuvenation')">Book rejuvenation consult</button>
-      </div>
-    </div>
-    <div class="svc-img">
-      <i class="ti ti-sun"></i>
-      <p>Skin rejuvenation photo</p>
-    </div>
-  </div>
-
-  <!-- FAQ -->
-  <div class="faq-strip">
+  <section class="faq-strip">
     <div class="faq-inner">
       <div>
-        <p class="faq-left-label">Common questions</p>
+        <p class="faq-left-label">FAQs</p>
         <h2 class="faq-left-title">Everything you want to know.</h2>
       </div>
       <div class="faq-items">
         <div class="faq-item">
-          <p class="faq-q">How long do results last?</p>
-          <p class="faq-a">Botox typically lasts 3–4 months. Dermal fillers last 9–18 months depending on the product and area. Skin rejuvenation results vary by treatment — we'll walk you through what to expect at your consult.</p>
+          <h3 class="faq-q">How long do results last?</h3>
+          <p class="faq-a">Neurotoxins typically last 3–4 months. Dermal fillers typically last 6–18 months, depending on the product and area treated.</p>
         </div>
         <div class="faq-item">
-          <p class="faq-q">Is there downtime after treatment?</p>
-          <p class="faq-a">Most injectable treatments require no downtime — you can return to daily activities immediately. Some skin treatments may involve mild redness for 24–48 hours. We offer zero-downtime options for every category.</p>
+          <h3 class="faq-q">Is there downtime after treatment?</h3>
+          <p class="faq-a">Most clients return to normal activities right away. Fillers can cause temporary swelling or bruising for a few days.</p>
         </div>
         <div class="faq-item">
-          <p class="faq-q">How do I know which treatment is right for me?</p>
-          <p class="faq-a">That's exactly what your complimentary consultation is for. We assess your skin, discuss your goals, and build a personalized plan — no pressure, no upsells, just honest guidance.</p>
+          <h3 class="faq-q">How do I know which treatment is right for me?</h3>
+          <p class="faq-a">That's what your consultation is for. We review your goals and health history and build a personalized plan, with no pressure and no upselling.</p>
         </div>
         <div class="faq-item">
-          <p class="faq-q">Is every treatment right for everyone?</p>
-          <p class="faq-a">No. Every treatment requires a consultation and health history review first. Some treatments aren't recommended during pregnancy or breastfeeding, or with certain medical conditions or medications. Results vary, and we'll be honest about what's realistic for you.</p>
+          <h3 class="faq-q">Is every treatment right for everyone?</h3>
+          <p class="faq-a">No. Every treatment requires a consultation and health history review first. Some treatments aren't recommended during pregnancy or breastfeeding, or with certain medical conditions or medications.</p>
         </div>
         <div class="faq-item">
-          <p class="faq-q">Who performs my treatment?</p>
-          <p class="faq-a">Every treatment at Altevé is performed by Karla Padilla, MSN, RN — a licensed registered nurse with advanced training in aesthetic injectables. Your safety and results are our first priority.</p>
+          <h3 class="faq-q">Who performs my treatment?</h3>
+          <p class="faq-a">Every treatment at Altevé is performed by Karla Padilla, MSN, RN, a licensed registered nurse trained in aesthetic injectables.</p>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- CTA -->
-  <div class="cta-bar">
+  <section class="cta-bar">
     <h2 class="cta-title">Not sure where to start?<br><em>We'll guide you.</em></h2>
-    <p class="cta-sub">Every journey begins with a complimentary, no-pressure consultation.</p>
+    <p class="cta-sub cta-copy">Enhance your natural beauty and experience rejuvenation at Altevé Aesthetics. Contact us today to schedule your consultation and discover the benefits of our personalized, non-surgical aesthetic treatments.</p>
     <div class="cta-btns">
-      <button class="btn-gold" onclick="openBookingModal()">Book your free consult</button>
+      <button class="btn-gold" onclick="openBookingModal()">Book Now</button>
     </div>
-  </div>
+  </section>
 
-  <!-- FOOTER -->
+  <div style="height:64px"></div>
+  <div class="med-disclaimer"><strong>Disclaimer:</strong> The information provided on this website is for general informational purposes only and is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions regarding a medical condition or treatment. The content on this website is not intended to diagnose, treat, cure, or prevent any disease. Use of this information is at your own risk. We are not responsible for any adverse effects or consequences resulting from the use of any information provided.</div>
+
   <footer>
     <div class="fcol">
-      <div class="footer-logo-main"><span>Á</span>LTEVÉ</div>
-      <div class="footer-logo-sub">Aesthetics · Fort Worth</div>
-      <p class="footer-tagline">Luxury clinical aesthetics<br>near Downtown Fort Worth, TX</p>
+      <img src="images/logo-light.png" alt="Altevé Aesthetics logo" class="footer-logo-img">
+      <p class="footer-tagline">Nurse-led medical aesthetics<br>in Fort Worth, Texas</p>
+    </div>
+    <div class="fcol">
+      <h4>Visit</h4>
+      <p class="f-info">5530 SW Loop 820<br>Fort Worth, TX 76109</p>
+      <p class="f-info">By appointment only</p>
+      <p class="f-info"><a href="tel:+17735922558">(773) 592-2558</a><br><a href="mailto:alteveaesthetics@gmail.com">alteveaesthetics@gmail.com</a></p>
     </div>
     <div class="fcol">
       <h4>Services</h4>
-      <a href="services.html">Neurotoxins</a>
-      <a href="services.html">Dermal Fillers</a>
-      <a href="services.html">Medical Skincare</a>
-      <a href="services.html">Skin Rejuvenation</a>
+      <a href="neurotoxins.html">Neurotoxins</a>
+      <a href="dermal-fillers.html">Dermal &amp; Lip Fillers</a>
+      <a href="services.html">All Services</a>
+      <a href="before-after.html">Before &amp; After</a>
     </div>
     <div class="fcol">
       <h4>Studio</h4>
-      <a href="about.html">About Us</a>
-      <a href="about.html">Our Philosophy</a>
-      <a href="before-after.html">Before & After</a>
-      <a href="#">Blog</a>
+      <a href="about.html">About Karla</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" onclick="openBookingModal(); return false;">Book A Consultation</a>
+      <a href="https://www.instagram.com/alteveaesthetics/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/alteveaesthetics/" target="_blank" rel="noopener">Facebook</a>
     </div>
-    <div class="fcol">
-      <h4>Connect</h4>
-      <a href="#" onclick="openBookingModal(); return false;">Book a Consult</a>
-      <a href="https://www.instagram.com/alteveeasthetics/" target="_blank" rel="noopener">Instagram</a>
-      <a href="#" onclick="openContactModal(); return false;">Contact</a>
-    </div>
-    <p class="footer-disclaimer">Individual results vary and are not guaranteed. All treatments require a consultation to determine candidacy. Information on this website is for general educational purposes and is not a substitute for medical advice, diagnosis, or treatment. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners.</p>
+    <p class="footer-disclaimer"><strong>Disclaimer:</strong> The information provided on this website is for general informational purposes only and is not intended as a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of a qualified healthcare provider with any questions regarding a medical condition or treatment. Individual results vary. Botox®, Dysport®, and Xeomin® are registered trademarks of their respective owners.</p>
     <div class="footer-bottom">
       <p>© 2026 Alteve Aesthetics LLC · Fort Worth, TX · All rights reserved</p>
-      <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+      <p><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-of-service">Terms of Service</a></p>
     </div>
   </footer>
 
@@ -470,169 +502,141 @@
   <div class="modal-overlay" id="bookingModal" onclick="if(event.target===this) closeBookingModal()">
     <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" onclick="closeBookingModal()" aria-label="Close">&times;</button>
-      <p class="modal-eyebrow">Request a consultation</p>
+      <p class="modal-eyebrow">Book a consultation</p>
       <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
-      <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your complimentary consultation.</p>
-      <form id="bookingForm" onsubmit="submitBookingForm(event)">
-        <div class="form-group">
-          <label class="form-label" for="bf-name">Full name</label>
-          <input class="form-input" type="text" id="bf-name" required>
-        </div>
+      <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your consultation.</p>
+      <form id="bookingForm" onsubmit="submitSiteForm(event, 'booking')">
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label" for="bf-email">Email</label>
-            <input class="form-input" type="email" id="bf-email" required>
+            <label class="form-label" for="bf-first">First name <span class="req">(required)</span></label>
+            <input class="form-input" type="text" id="bf-first" autocomplete="given-name" required>
           </div>
           <div class="form-group">
-            <label class="form-label" for="bf-phone">Phone</label>
-            <input class="form-input" type="tel" id="bf-phone" required>
+            <label class="form-label" for="bf-last">Last name <span class="req">(required)</span></label>
+            <input class="form-input" type="text" id="bf-last" autocomplete="family-name" required>
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label" for="bf-treatment">Desired treatment</label>
+          <label class="form-label" for="bf-email">Email <span class="req">(required)</span></label>
+          <input class="form-input" type="email" id="bf-email" autocomplete="email" required>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" id="bf-news" name="news">
+          <label for="bf-news">Sign up for news and updates</label>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-phone">Phone <span class="opt">Not required</span></label>
+          <input class="form-input" type="tel" id="bf-phone" autocomplete="tel">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-treatment">Desired treatment <span class="req">(required)</span></label>
           <select class="form-select" id="bf-treatment" required>
             <option value="" disabled selected>Select one</option>
-            <option>Neurotoxins</option>
+            <option>Neurotoxins (Botox, Dysport, Xeomin)</option>
             <option>Dermal Fillers</option>
-            <option>Medical Skincare</option>
-            <option>Skin Rejuvenation</option>
+            <option>Lip Fillers</option>
             <option>Not sure yet</option>
           </select>
         </div>
-        <div class="sms-group">
-          <div class="form-check">
-            <input type="checkbox" id="bf-sms-care">
-            <label for="bf-sms-care">Yes, I agree to receive appointment-related text messages (confirmations, reminders, and follow-ups) from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Optional.</label>
-          </div>
-          <div class="form-check">
-            <input type="checkbox" id="bf-sms-promo">
-            <label for="bf-sms-promo">Yes, I agree to receive promotional and marketing text messages from Altevé Aesthetics at the phone number provided. Message frequency varies. Message &amp; data rates may apply. Reply STOP to opt out or HELP for help. Consent is not a condition of purchase. Optional.</label>
-          </div>
+        <div class="form-group">
+          <label class="form-label" for="bf-message">Message <span class="req">(optional)</span></label>
+          <textarea class="form-input form-textarea" id="bf-message" rows="3" ></textarea>
         </div>
-        <p class="form-note">By submitting, you agree to our <a href="terms.html" target="_blank">Terms of Service</a> and <a href="privacy.html" target="_blank">Privacy Policy</a>. Tapping Complete sends these details directly to Altevé.</p>
-        <button type="submit" class="modal-submit">Complete</button>
+        <div class="form-check sms-check">
+          <input type="checkbox" id="bf-sms" name="sms">
+          <label for="bf-sms">By checking this box, You agree to receive advertising and marketing communications, including promotional announcements and exclusive deals from Alteve Aesthetics LLC. Consent is not a condition of purchase. Message frequency may vary. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.</label>
+        </div>
+        <p class="form-links">View <a href="/terms-of-service" style="text-decoration: underline;">Terms of Service</a> and <a href="/privacy-policy" style="text-decoration: underline;">Privacy Policy</a>.</p>
+        <button type="submit" class="modal-submit">Request Consultation</button>
       </form>
     </div>
   </div>
 
-  <!-- CONTACT MODAL -->
-  <div class="modal-overlay" id="contactModal" onclick="if(event.target===this) closeContactModal()">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
-      <button class="modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
-      <p class="modal-eyebrow">Get in touch</p>
-      <h2 class="modal-title" id="contactModalTitle">We'd love to hear from you.</h2>
-      <p class="modal-sub">For questions, scheduling changes, or anything else, reach us directly and we'll respond as soon as we can.</p>
-      <a class="modal-submit modal-email-link" href="mailto:alteveaesthetics@gmail.com">Email alteveaesthetics@gmail.com</a>
-    </div>
-  </div>
-
   <script>
-    function setActive(el) {
-      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-      el.classList.add('active');
+    var SITE_EMAIL = 'alteveaesthetics@gmail.com';
+    function toggleNav(btn) {
+      var nav = btn.closest('nav');
+      var open = nav.classList.toggle('menu-open');
+      btn.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     }
-
-    function openBookingModal(presetTreatment, presetNote) {
-      document.getElementById('bookingModal').classList.add('open');
+    function toggleDropdown(btn) {
+      var li = btn.parentElement;
+      var open = li.classList.toggle('dd-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    document.addEventListener('click', function (e) {
+      document.querySelectorAll('.has-dropdown.dd-open').forEach(function (li) {
+        if (!li.contains(e.target)) { li.classList.remove('dd-open'); li.querySelector('.dd-toggle').setAttribute('aria-expanded', 'false'); }
+      });
+    });
+    function openBookingModal(presetTreatment) {
+      var m = document.getElementById('bookingModal');
+      m.classList.add('open');
       document.body.style.overflow = 'hidden';
-
       var form = document.getElementById('bookingForm');
       form.reset();
       form.style.display = 'block';
-      form.setAttribute('data-note', presetNote || '');
-
-      var submitBtn = form.querySelector('.modal-submit');
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Complete';
-
+      var b = form.querySelector('.modal-submit'); b.disabled = false; b.textContent = 'Request Consultation';
       document.getElementById('modalTitle').textContent = "Let's plan your visit.";
-      var sub = document.getElementById('modalSub');
-      sub.textContent = presetNote
-        ? 'Share a few details and we will follow up to schedule your visit with ' + presetNote + '.'
-        : 'Share a few details and we will follow up to schedule your complimentary consultation.';
-      document.getElementById('bf-treatment').value = presetTreatment || '';
+      document.getElementById('modalSub').textContent = 'Share a few details and we will follow up to schedule your consultation.';
+      if (presetTreatment) document.getElementById('bf-treatment').value = presetTreatment;
     }
     function closeBookingModal() {
       document.getElementById('bookingModal').classList.remove('open');
       document.body.style.overflow = '';
     }
-    function openContactModal() {
-      document.getElementById('contactModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeContactModal() {
-      document.getElementById('contactModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { closeBookingModal(); closeContactModal(); }
-    });
-    function submitBookingForm(e) {
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeBookingModal(); });
+    function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+    function chk(id) { var el = document.getElementById(id); return el && el.checked ? 'Yes' : 'No'; }
+    function submitSiteForm(e, kind) {
       e.preventDefault();
-      var form = document.getElementById('bookingForm');
-      var name = document.getElementById('bf-name').value.trim();
-      var email = document.getElementById('bf-email').value.trim();
-      var phone = document.getElementById('bf-phone').value.trim();
-      var treatment = document.getElementById('bf-treatment').value;
-      var note = form.getAttribute('data-note');
-      var smsCare = document.getElementById('bf-sms-care').checked ? 'Yes' : 'No';
-      var smsPromo = document.getElementById('bf-sms-promo').checked ? 'Yes' : 'No';
-      var consentTime = new Date().toISOString();
-
-      var subjectName = note || treatment || 'Consultation';
-      var subject = 'New Consultation Request — ' + subjectName;
-      var bodyLines = [
-        'Name: ' + name,
-        'Email: ' + email,
-        'Phone: ' + phone,
-        'Desired Treatment: ' + treatment,
-        'SMS Consent (Appointments): ' + smsCare,
-        'SMS Consent (Promotional): ' + smsPromo,
-        'Consent Timestamp (UTC): ' + consentTime,
-        'Consent Page: ' + window.location.href
-      ];
-      if (note) bodyLines.push('Requested Provider: ' + note);
-
-      var submitBtn = form.querySelector('.modal-submit');
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Sending…';
-
+      var p = kind === 'booking' ? 'bf' : 'cf';
+      var form = e.target;
+      var name = val(p + '-first') + ' ' + val(p + '-last');
+      var treatment = val(p + '-treatment');
+      var stamp = new Date().toISOString();
+      var subject = kind === 'booking'
+        ? 'New Consultation Request — ' + (treatment || 'Consultation')
+        : 'New Website Message — ' + name;
       var payload = {
-        Name: name,
-        'Email Address': email,
-        Phone: phone,
-        'Desired Treatment': treatment,
-        'Requested Provider': note || 'N/A',
-        'SMS Consent (Appointments)': smsCare,
-        'SMS Consent (Promotional)': smsPromo,
-        'Consent Timestamp (UTC)': consentTime,
+        'First Name': val(p + '-first'),
+        'Last Name': val(p + '-last'),
+        'Email Address': val(p + '-email'),
+        'Phone': val(p + '-phone') || 'Not provided',
+        'Desired Treatment': treatment || 'N/A',
+        'Message': val(p + '-message') || 'N/A',
+        'News & Updates Opt-In': chk(p + '-news'),
+        'SMS Marketing Consent': chk(p + '-sms'),
+        'Consent Timestamp (UTC)': stamp,
         'Consent Page': window.location.href,
         _subject: subject,
         _template: 'table',
         _captcha: 'false',
-        _replyto: email
+        _replyto: val(p + '-email')
       };
-
-      fetch('https://formsubmit.co/ajax/alteveaesthetics@gmail.com', {
+      var lines = Object.keys(payload).filter(function (k) { return k.charAt(0) !== '_'; }).map(function (k) { return k + ': ' + payload[k]; });
+      var btn = form.querySelector('button[type=submit]');
+      var original = btn.textContent;
+      btn.disabled = true; btn.textContent = 'Sending…';
+      fetch('https://formsubmit.co/ajax/' + SITE_EMAIL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(payload)
       })
-        .then(function (res) {
-          if (!res.ok) throw new Error('Request failed');
-          return res.json();
-        })
+        .then(function (res) { if (!res.ok) throw new Error('Request failed'); return res.json(); })
         .then(function () {
           form.style.display = 'none';
-          document.getElementById('modalTitle').textContent = "You're all set.";
-          document.getElementById('modalSub').textContent = "Thank you — we've received your request and will reach out shortly to confirm your visit.";
+          var done = form.parentElement.querySelector('.form-done');
+          if (kind === 'booking') {
+            document.getElementById('modalTitle').textContent = "You're all set.";
+            document.getElementById('modalSub').textContent = "Thank you. We've received your request and will reach out shortly to confirm your visit.";
+          } else if (done) { done.style.display = 'block'; }
         })
         .catch(function () {
-          // Email service unavailable — fall back to opening the visitor's own email app
-          var body = encodeURIComponent(bodyLines.join('\n'));
-          window.location.href = 'mailto:alteveaesthetics@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Complete';
+          window.location.href = 'mailto:' + SITE_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+          btn.disabled = false; btn.textContent = original;
         });
     }
   </script>
