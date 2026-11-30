@@ -261,6 +261,7 @@
     .sms-check label { font-size: 11px; }
     .form-links { font-size: 11px; color: var(--text-mid); margin: -6px 0 22px 25px; }
     .form-links a { color: var(--text-dark); }
+    .hp-field { position: absolute; left: -9999px; height: 0; overflow: hidden; }
 
     footer { grid-template-columns: 1.4fr 1.2fr 1fr 1fr !important; }
     .footer-logo-img { height: 86px; width: auto; display: block; }
@@ -514,7 +515,7 @@
       <p class="modal-eyebrow">Book a consultation</p>
       <h2 class="modal-title" id="modalTitle">Let's plan your visit.</h2>
       <p class="modal-sub" id="modalSub">Share a few details and we will follow up to schedule your consultation.</p>
-      <form id="bookingForm" action="https://formsubmit.co/alteveaesthetics@gmail.com" method="POST" onsubmit="return prepSiteForm(this, 'bf')">
+      <form id="bookingForm" name="booking" action="/thank-you.html" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return prepSiteForm(this, 'bf')">
         <div class="form-row">
           <div class="form-group">
             <label class="form-label" for="bf-first">First name <span class="req">(required)</span></label>
@@ -556,13 +557,10 @@
           <label for="bf-sms">By checking this box, You agree to receive advertising and marketing communications, including promotional announcements and exclusive deals from Alteve Aesthetics LLC. Consent is not a condition of purchase. Message frequency may vary. Message and data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.</label>
         </div>
         <p class="form-links">View <a href="/terms-of-service" style="text-decoration: underline;">Terms of Service</a> and <a href="/privacy-policy" style="text-decoration: underline;">Privacy Policy</a>.</p>
-        <input type="hidden" name="_subject" value="New Consultation Request">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_next" value="https://alteveaesthetics.com/thank-you.html">
-        <input type="hidden" name="_autoresponse" value="Thank you for contacting Altevé Aesthetics. We have received your request and will reach out within one business day. If you need us sooner, call (773) 592-2558. Please do not reply with medical information. A copy of your submission is below.">
-        <input type="hidden" name="_honey" value="" style="display:none">
+        <input type="hidden" name="form-name" value="booking">
+        <p class="hp-field" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <input type="hidden" name="Form" value="Book A Consultation">
-        <input type="hidden" name="News &amp; Updates Opt-In" value="No">
+        <input type="hidden" name="News and Updates Opt-In" value="No">
         <input type="hidden" name="SMS Marketing Consent" value="No">
         <input type="hidden" name="Consent Timestamp (UTC)" value="">
         <input type="hidden" name="Consent Page" value="">
@@ -610,15 +608,10 @@
     function prepSiteForm(form, p) {
       var yes = function (id) { var el = document.getElementById(id); return el && el.checked ? 'Yes' : 'No'; };
       var set = function (name, v) { var el = form.querySelector('input[name="' + name + '"]'); if (el) el.value = v; };
-      set('News & Updates Opt-In', yes(p + '-news'));
+      set('News and Updates Opt-In', yes(p + '-news'));
       set('SMS Marketing Consent', yes(p + '-sms'));
       set('Consent Timestamp (UTC)', new Date().toISOString());
       set('Consent Page', window.location.href);
-      if (/^https?:/.test(window.location.origin)) set('_next', window.location.origin + '/thank-you.html');
-      var tr = document.getElementById(p + '-treatment');
-      var first = document.getElementById(p + '-first'), last = document.getElementById(p + '-last');
-      var who = (first ? first.value : '') + ' ' + (last ? last.value : '');
-      set('_subject', p === 'bf' ? 'New Consultation Request — ' + (tr ? tr.value : '') : 'New Website Message — ' + who);
       var btn = form.querySelector('button[type=submit]');
       if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
       return true;
